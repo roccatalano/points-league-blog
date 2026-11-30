@@ -1,7 +1,7 @@
 {
- "updated_utc": "2026-11-30T10:57:24+00:00",
- "fa_points_per_game": 23.3,
- "fa_points_per_day": 11.18,
+ "updated_utc": "2026-11-30T23:57:07+00:00",
+ "fa_points_per_game": 22.5,
+ "fa_points_per_day": 10.8,
  "fa_pool": 10,
  "trades": [
   {
@@ -498,7 +498,7 @@
   }
  ],
  "pickups": {
-  "count": 176,
+  "count": 179,
   "best": [
    {
     "player": "Davion Mitchell",
@@ -2463,6 +2463,36 @@
     "starts": 0,
     "fpts": 0.0,
     "per_start": null
+   },
+   {
+    "player": "Jake LaRavia",
+    "team": "Joseph's Scary Team",
+    "bid": 0,
+    "type": "free agent",
+    "date": "2026-11-30",
+    "starts": 0,
+    "fpts": 0.0,
+    "per_start": null
+   },
+   {
+    "player": "Kris Murray",
+    "team": "Spicy town Mayo",
+    "bid": 0,
+    "type": "free agent",
+    "date": "2026-11-30",
+    "starts": 0,
+    "fpts": 0.0,
+    "per_start": null
+   },
+   {
+    "player": "Reed Sheppard",
+    "team": "Spicy town Mayo",
+    "bid": 0,
+    "type": "free agent",
+    "date": "2026-11-30",
+    "starts": 0,
+    "fpts": 0.0,
+    "per_start": null
    }
   ],
   "by_team": [
@@ -2486,7 +2516,7 @@
    },
    {
     "team": "Joseph's Scary Team",
-    "pickups": 7,
+    "pickups": 8,
     "fpts": 1785.0,
     "faab": 0
    },
@@ -2516,7 +2546,7 @@
    },
    {
     "team": "Spicy town Mayo",
-    "pickups": 20,
+    "pickups": 22,
     "fpts": 1000.0,
     "faab": 0
    },
@@ -2553,7 +2583,7 @@
   ]
  },
  "drops": {
-  "count": 150,
+  "count": 151,
   "all": [
    {
     "player": "Davion Mitchell",
@@ -2918,7 +2948,7 @@
    {
     "player": "Myles Turner",
     "team": "RayJayDaPawnSTAH",
-    "now": "Joseph's Scary Team",
+    "now": "free agent",
     "date": "2026-11-11",
     "games": 8,
     "fpts": 236.0,
@@ -3026,7 +3056,7 @@
    {
     "player": "Jake LaRavia",
     "team": "Big Herro Glick",
-    "now": "free agent",
+    "now": "Joseph's Scary Team",
     "date": "2026-11-07",
     "games": 10,
     "fpts": 186.0,
@@ -3051,18 +3081,9 @@
     "per_game": 22.8
    },
    {
-    "player": "Reed Sheppard",
-    "team": "Spicy town Mayo",
-    "now": "free agent",
-    "date": "2026-11-08",
-    "games": 10,
-    "fpts": 180.0,
-    "per_game": 18.0
-   },
-   {
     "player": "Jake LaRavia",
     "team": "No Scrubs",
-    "now": "free agent",
+    "now": "Joseph's Scary Team",
     "date": "2026-11-08",
     "games": 9,
     "fpts": 178.0,
@@ -3332,7 +3353,7 @@
    {
     "player": "Reed Sheppard",
     "team": "Big Herro Glick",
-    "now": "free agent",
+    "now": "Spicy town Mayo",
     "date": "2026-11-17",
     "games": 5,
     "fpts": 102.0,
@@ -3636,15 +3657,6 @@
     "per_game": 17.0
    },
    {
-    "player": "Precious Achiuwa",
-    "team": "Downtown Euros",
-    "now": "free agent",
-    "date": "2026-11-27",
-    "games": 1,
-    "fpts": 33.0,
-    "per_game": 33.0
-   },
-   {
     "player": "Sandro Mamukelashvili",
     "team": "Kream team",
     "now": "free agent",
@@ -3901,6 +3913,33 @@
     "team": "Kuminga Lot",
     "now": "free agent",
     "date": "2026-11-29",
+    "games": 0,
+    "fpts": 0,
+    "per_game": null
+   },
+   {
+    "player": "Myles Turner",
+    "team": "Joseph's Scary Team",
+    "now": "free agent",
+    "date": "2026-11-30",
+    "games": 0,
+    "fpts": 0,
+    "per_game": null
+   },
+   {
+    "player": "Kris Murray",
+    "team": "Spicy town Mayo",
+    "now": "free agent",
+    "date": "2026-11-30",
+    "games": 0,
+    "fpts": 0,
+    "per_game": null
+   },
+   {
+    "player": "Christian Anderson",
+    "team": "Downtown Euros",
+    "now": "free agent",
+    "date": "2026-11-30",
     "games": 0,
     "fpts": 0,
     "per_game": null
