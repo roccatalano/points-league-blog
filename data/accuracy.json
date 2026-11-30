@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-11-30T01:32:24+00:00",
+ "updated_utc": "2026-11-30T10:57:26+00:00",
  "summary": {
-  "matchups": 35,
-  "called": 20,
-  "callable": 35,
-  "brier": 0.243,
-  "avg_miss_points": 152.7,
-  "bias_points": -56.1,
-  "in_range": 23,
+  "matchups": 42,
+  "called": 26,
+  "callable": 42,
+  "brier": 0.226,
+  "avg_miss_points": 146.0,
+  "bias_points": -52.6,
+  "in_range": 26,
   "range_target_pct": 80,
   "calibration": [
    {
@@ -22,28 +22,28 @@
    },
    {
     "bucket": "70-80%",
-    "n": 6,
-    "fav_won_pct": 67
+    "n": 8,
+    "fav_won_pct": 75
    },
    {
     "bucket": "80-90%",
-    "n": 3,
-    "fav_won_pct": 67
+    "n": 4,
+    "fav_won_pct": 75
    },
    {
     "bucket": "90-100%",
-    "n": 9,
-    "fav_won_pct": 89
+    "n": 13,
+    "fav_won_pct": 85
    }
   ],
   "live_only": {
-   "matchups": 14,
-   "called": 7,
-   "callable": 14,
-   "brier": 0.272,
-   "avg_miss_points": 147.1,
-   "bias_points": -24.9,
-   "in_range": 8,
+   "matchups": 21,
+   "called": 13,
+   "callable": 21,
+   "brier": 0.229,
+   "avg_miss_points": 135.4,
+   "bias_points": -28.3,
+   "in_range": 11,
    "range_target_pct": 80,
    "calibration": [
     {
@@ -58,18 +58,18 @@
     },
     {
      "bucket": "70-80%",
-     "n": 1,
-     "fav_won_pct": 0
+     "n": 3,
+     "fav_won_pct": 67
     },
     {
      "bucket": "80-90%",
-     "n": 1,
+     "n": 2,
      "fav_won_pct": 100
     },
     {
      "bucket": "90-100%",
-     "n": 5,
-     "fav_won_pct": 80
+     "n": 9,
+     "fav_won_pct": 78
     }
    ]
   },
@@ -966,7 +966,7 @@
    "opening": true,
    "rebuilt": false,
    "saved_utc": "2026-11-23T10:12:38+00:00",
-   "finished": false,
+   "finished": true,
    "matchups": [
     {
      "home": "Big Herro Glick",
@@ -979,6 +979,17 @@
      "margin_80": [
       -233.9,
       95.5
+     ],
+     "actual": [
+      1235.0,
+      1361.0
+     ],
+     "called": true,
+     "brier": 0.078,
+     "in_range": true,
+     "miss": [
+      63.6,
+      119.2
      ]
     },
     {
@@ -992,6 +1003,17 @@
      "margin_80": [
       -249.0,
       86.1
+     ],
+     "actual": [
+      946.0,
+      1230.0
+     ],
+     "called": true,
+     "brier": 0.068,
+     "in_range": false,
+     "miss": [
+      -170.9,
+      31.5
      ]
     },
     {
@@ -1005,6 +1027,17 @@
      "margin_80": [
       -43.7,
       268.1
+     ],
+     "actual": [
+      1159.0,
+      831.0
+     ],
+     "called": true,
+     "brier": 0.034,
+     "in_range": false,
+     "miss": [
+      30.0,
+      -193.2
      ]
     },
     {
@@ -1018,6 +1051,17 @@
      "margin_80": [
       -1.5,
       355.2
+     ],
+     "actual": [
+      1161.0,
+      1356.0
+     ],
+     "called": false,
+     "brier": 0.81,
+     "in_range": false,
+     "miss": [
+      -138.0,
+      234.5
      ]
     },
     {
@@ -1031,6 +1075,17 @@
      "margin_80": [
       41.9,
       371.7
+     ],
+     "actual": [
+      1338.0,
+      1109.0
+     ],
+     "called": true,
+     "brier": 0.004,
+     "in_range": true,
+     "miss": [
+      42.3,
+      17.9
      ]
     },
     {
@@ -1044,6 +1099,17 @@
      "margin_80": [
       -1228.0,
       -985.5
+     ],
+     "actual": [
+      0.0,
+      1071.0
+     ],
+     "called": true,
+     "brier": 0.0,
+     "in_range": true,
+     "miss": [
+      -63.2,
+      -99.3
      ]
     },
     {
@@ -1057,6 +1123,117 @@
      "margin_80": [
       -573.3,
       -214.2
+     ],
+     "actual": [
+      1006.0,
+      1204.0
+     ],
+     "called": true,
+     "brier": 0.0,
+     "in_range": false,
+     "miss": [
+      -84.8,
+      -281.5
+     ]
+    }
+   ]
+  },
+  {
+   "week": 7,
+   "opening": true,
+   "rebuilt": false,
+   "saved_utc": "2026-11-30T10:57:08+00:00",
+   "finished": false,
+   "matchups": [
+    {
+     "home": "Kuminga Lot",
+     "away": "Big Herro Glick",
+     "home_win_pct": 56,
+     "proj": [
+      1050.4,
+      1038.1
+     ],
+     "margin_80": [
+      -138.8,
+      162.9
+     ]
+    },
+    {
+     "home": "coachcainzey",
+     "away": "Joseph's Scary Team",
+     "home_win_pct": 73,
+     "proj": [
+      1138.9,
+      1061.9
+     ],
+     "margin_80": [
+      -86.7,
+      241.7
+     ]
+    },
+    {
+     "home": "Kawhi Me A River",
+     "away": "Spicy town Mayo",
+     "home_win_pct": 88,
+     "proj": [
+      1231.3,
+      1084.7
+     ],
+     "margin_80": [
+      -11.1,
+      308.4
+     ]
+    },
+    {
+     "home": "Kream team",
+     "away": "No Scrubs",
+     "home_win_pct": 7,
+     "proj": [
+      920.3,
+      1097.6
+     ],
+     "margin_80": [
+      -331.6,
+      -26.4
+     ]
+    },
+    {
+     "home": "Ant Social Behaviour",
+     "away": "Downtown Euros",
+     "home_win_pct": 7,
+     "proj": [
+      880.5,
+      1077.6
+     ],
+     "margin_80": [
+      -356.3,
+      -33.6
+     ]
+    },
+    {
+     "home": "Rye RSL",
+     "away": "RayJayDaPawnSTAH",
+     "home_win_pct": 2,
+     "proj": [
+      777.2,
+      993.7
+     ],
+     "margin_80": [
+      -355.9,
+      -82.7
+     ]
+    },
+    {
+     "home": "NAWSectual",
+     "away": "BYE",
+     "home_win_pct": 100,
+     "proj": [
+      1055.4,
+      10.8
+     ],
+     "margin_80": [
+      939.9,
+      1151.0
      ]
     }
    ]
