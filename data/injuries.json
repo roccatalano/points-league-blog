@@ -1,44 +1,7 @@
 {
- "updated_utc": "2026-12-03T09:25:40.901043+00:00",
+ "updated_utc": "2026-12-03T15:34:39.410448+00:00",
  "today_et": "2026-12-03",
  "players": [
-  {
-   "name": "Cormac Ryan",
-   "nba_team": "MIL",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "injury": "Left Ankle",
-   "return_date": "2026-12-02",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Ryan contributed 14 points (4-9 FG, 3-7 3Pt, 3-5 FT), six rebounds and one steal in 26 minutes during Wednesday's 125-104 preseason defeat against the Bulls.",
-   "note_date": "2026-12-02",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Darius Garland",
-   "nba_team": "LAC",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "injury": "Right Groin",
-   "return_date": "2026-12-02",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Garland (groin) is questionable to return to Wednesday's game against Minnesota, Ohm Youngmisuk of ESPN.com reports.",
-   "note_date": "2026-12-03",
-   "fantasy_team": "Kawhi Me A River",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 36.0,
-    "PTS": 21.0,
-    "REB": 2.5,
-    "AST": 7.0
-   }
-  },
   {
    "name": "Malik Dia",
    "nba_team": "NO",
@@ -51,22 +14,6 @@
    "timeframe": "Days",
    "note": "Dia was transferred Monday from the G League's Laketown Squadron to New Orleans.",
    "note_date": "2026-12-02",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Quenton Jackson",
-   "nba_team": "IND",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "injury": "Foot",
-   "return_date": "2026-12-02",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Jackson (foot) is questionable to return to Wednesday's game against Atlanta.",
-   "note_date": "2026-12-03",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -373,6 +320,22 @@
    }
   },
   {
+   "name": "Cormac Ryan",
+   "nba_team": "MIL",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "injury": "Left Ankle",
+   "return_date": "2026-12-05",
+   "days_out": 2,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Ryan contributed 14 points (4-9 FG, 3-7 3Pt, 3-5 FT), six rebounds and one steal in 26 minutes during Wednesday's 125-104 preseason defeat against the Bulls.",
+   "note_date": "2026-12-02",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Damian Lillard",
    "nba_team": "POR",
    "pos": "G",
@@ -424,8 +387,8 @@
    "fantasy_team": "RayJayDaPawnSTAH",
    "on_ir": false,
    "per_game": {
-    "FPTS": 32.1,
-    "PTS": 16.8,
+    "FPTS": 31.7,
+    "PTS": 16.7,
     "REB": 3.8,
     "AST": 4.0
    }
@@ -481,6 +444,27 @@
     "PTS": 20.7,
     "REB": 5.8,
     "AST": 4.8
+   }
+  },
+  {
+   "name": "Darius Garland",
+   "nba_team": "LAC",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "injury": "Right Groin",
+   "return_date": "2026-12-06",
+   "days_out": 3,
+   "games_missed": 0,
+   "timeframe": "1 week",
+   "note": "Garland did not return to Wednesday's 124-122 loss to Minnesota due to right groin soreness, finishing with eight points, three rebounds and eight assists in 20 minutes.",
+   "note_date": "2026-12-03",
+   "fantasy_team": "Kawhi Me A River",
+   "on_ir": false,
+   "per_game": {
+    "FPTS": 35.6,
+    "PTS": 20.6,
+    "REB": 2.5,
+    "AST": 7.0
    }
   },
   {
@@ -678,10 +662,10 @@
    "fantasy_team": "No Scrubs",
    "on_ir": false,
    "per_game": {
-    "FPTS": 21.8,
-    "PTS": 6.8,
+    "FPTS": 21.5,
+    "PTS": 6.7,
     "REB": 2.3,
-    "AST": 1.1
+    "AST": 1.0
    }
   },
   {
@@ -944,6 +928,22 @@
    "per_game": null
   },
   {
+   "name": "Quenton Jackson",
+   "nba_team": "IND",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "injury": "Foot",
+   "return_date": "2026-12-07",
+   "days_out": 4,
+   "games_missed": 0,
+   "timeframe": "1 week",
+   "note": "Jackson did not return to Wednesday's 127-119 win over Atlanta due to left foot soreness, logging 14 minutes.",
+   "note_date": "2026-12-03",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Scottie Barnes",
    "nba_team": "TOR",
    "pos": "F",
@@ -1039,22 +1039,6 @@
    }
   },
   {
-   "name": "Jaylin Williams",
-   "nba_team": "OKC",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Back",
-   "return_date": "2026-12-09",
-   "days_out": 6,
-   "games_missed": 1,
-   "timeframe": "1 week",
-   "note": "Williams (back) is listed as out for Wednesday's game against Brooklyn.",
-   "note_date": "2026-12-01",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
    "name": "Evan Mobley",
    "nba_team": "CLE",
    "pos": "C",
@@ -1087,6 +1071,22 @@
    "timeframe": "1 week",
    "note": "Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days.",
    "note_date": "2026-11-29",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Jaylin Williams",
+   "nba_team": "OKC",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Back",
+   "return_date": "2026-12-10",
+   "days_out": 7,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Williams (back) is listed as out for Wednesday's game against Brooklyn.",
+   "note_date": "2026-12-01",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
