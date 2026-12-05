@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-05T08:43:50+00:00",
+ "updated_utc": "2026-12-05T17:42:26+00:00",
  "fa_points_per_game": 23.8,
  "fa_points_per_day": 11.42,
  "fa_pool": 10,
@@ -538,7 +538,7 @@
   }
  ],
  "pickups": {
-  "count": 194,
+  "count": 195,
   "best": [
    {
     "player": "Davion Mitchell",
@@ -2675,6 +2675,16 @@
     "per_start": null
    },
    {
+    "player": "Jaylen Wells",
+    "team": "Big Herro Glick",
+    "bid": 0,
+    "type": "free agent",
+    "date": "2026-12-05",
+    "starts": 0,
+    "fpts": 0.0,
+    "per_start": null
+   },
+   {
     "player": "Anfernee Simons",
     "team": "Spicy town Mayo",
     "bid": 0,
@@ -2718,7 +2728,7 @@
    },
    {
     "team": "Big Herro Glick",
-    "pickups": 23,
+    "pickups": 24,
     "fpts": 1395.0,
     "faab": 0
    },
@@ -2773,7 +2783,7 @@
   ]
  },
  "drops": {
-  "count": 166,
+  "count": 167,
   "all": [
    {
     "player": "Davion Mitchell",
@@ -3237,7 +3247,7 @@
    {
     "player": "Jaylen Wells",
     "team": "No Scrubs",
-    "now": "free agent",
+    "now": "Big Herro Glick",
     "date": "2026-11-15",
     "games": 10,
     "fpts": 218.0,
@@ -3579,7 +3589,7 @@
    {
     "player": "Jaylen Wells",
     "team": "Spicy town Mayo",
-    "now": "free agent",
+    "now": "Big Herro Glick",
     "date": "2026-11-23",
     "games": 5,
     "fpts": 124.0,
@@ -4209,7 +4219,7 @@
    {
     "player": "Jaylen Wells",
     "team": "coachcainzey",
-    "now": "free agent",
+    "now": "Big Herro Glick",
     "date": "2026-12-03",
     "games": 0,
     "fpts": 0,
@@ -4265,6 +4275,15 @@
     "team": "coachcainzey",
     "now": "free agent",
     "date": "2026-12-04",
+    "games": 0,
+    "fpts": 0,
+    "per_game": null
+   },
+   {
+    "player": "Luguentz Dort",
+    "team": "Big Herro Glick",
+    "now": "free agent",
+    "date": "2026-12-05",
     "games": 0,
     "fpts": 0,
     "per_game": null

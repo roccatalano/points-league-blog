@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-05T16:35:07.283757+00:00",
+ "updated_utc": "2026-12-05T17:42:30.444926+00:00",
  "today_et": "2026-12-05",
  "players": [
   {
@@ -193,22 +193,6 @@
    }
   },
   {
-   "name": "Izaiyah Nelson",
-   "nba_team": "ORL",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Left Ankle",
-   "return_date": "2026-12-06",
-   "days_out": 1,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons.",
-   "note_date": "2026-11-29",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
    "name": "Jaden Akins",
    "nba_team": "NY",
    "pos": "G",
@@ -220,22 +204,6 @@
    "timeframe": "Days",
    "note": null,
    "note_date": "2026-12-05",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Jonathan Isaac",
-   "nba_team": "ORL",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Left Knee",
-   "return_date": "2026-12-06",
-   "days_out": 1,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Isaac (knee) has been ruled out for Sunday's game against the Pistons.",
-   "note_date": "2026-11-29",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -358,22 +326,6 @@
    "timeframe": "Days",
    "note": "Thybulle won't return to Wednesday's game against the Pelicans, Mike Trudell of Spectrum SportsNet reports. He finished with two points (1-3 FG, 0-2 3Pt), one rebounds, two steals and one block over 11 minutes.",
    "note_date": "2026-12-03",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Noah Penda",
-   "nba_team": "ORL",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Right Hamstring",
-   "return_date": "2026-12-06",
-   "days_out": 1,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
-   "note_date": "2026-11-29",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -675,14 +627,9 @@
    "timeframe": "1 week",
    "note": "Dort (shoulder) won't return to Friday's game against the 76ers.",
    "note_date": "2026-12-05",
-   "fantasy_team": "Big Herro Glick",
+   "fantasy_team": null,
    "on_ir": false,
-   "per_game": {
-    "FPTS": 19.6,
-    "PTS": 9.7,
-    "REB": 3.4,
-    "AST": 1.3
-   }
+   "per_game": null
   },
   {
    "name": "Tobias Harris",
@@ -1039,22 +986,6 @@
    "per_game": null
   },
   {
-   "name": "Johnny Furphy",
-   "nba_team": "IND",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Right Knee",
-   "return_date": "2026-12-13",
-   "days_out": 8,
-   "games_missed": 2,
-   "timeframe": "1-2 weeks",
-   "note": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.",
-   "note_date": "2026-12-02",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
    "name": "Kawhi Leonard",
    "nba_team": "TOR",
    "pos": "F",
@@ -1134,6 +1065,22 @@
    "per_game": null
   },
   {
+   "name": "Izaiyah Nelson",
+   "nba_team": "ORL",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Left Ankle",
+   "return_date": "2026-12-14",
+   "days_out": 9,
+   "games_missed": 3,
+   "timeframe": "1-2 weeks",
+   "note": "Nelson (ankle) has been ruled out for Sunday's game against Cleveland.",
+   "note_date": "2026-12-05",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Jaren Jackson Jr.",
    "nba_team": "UTAH",
    "pos": "F",
@@ -1155,6 +1102,22 @@
    }
   },
   {
+   "name": "Jonathan Isaac",
+   "nba_team": "ORL",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Left Knee",
+   "return_date": "2026-12-14",
+   "days_out": 9,
+   "games_missed": 3,
+   "timeframe": "1-2 weeks",
+   "note": "Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.",
+   "note_date": "2026-12-05",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Marcus Sasser",
    "nba_team": "DAL",
    "pos": "G",
@@ -1165,6 +1128,22 @@
    "games_missed": 0,
    "timeframe": "1-2 weeks",
    "note": "Sasser (leg) won't play Friday against the Spurs.",
+   "note_date": "2026-12-05",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Noah Penda",
+   "nba_team": "ORL",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Right Hamstring",
+   "return_date": "2026-12-14",
+   "days_out": 9,
+   "games_missed": 3,
+   "timeframe": "1-2 weeks",
+   "note": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland.",
    "note_date": "2026-12-05",
    "fantasy_team": null,
    "on_ir": false,
