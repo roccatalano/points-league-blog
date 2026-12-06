@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-06T15:07:25.820477+00:00",
+ "updated_utc": "2026-12-06T16:35:29.443912+00:00",
  "today_et": "2026-12-06",
  "players": [
   {
@@ -331,24 +331,24 @@
    }
   },
   {
-   "name": "Jrue Holiday",
-   "nba_team": "POR",
-   "pos": "G",
+   "name": "Jerami Grant",
+   "nba_team": "MEM",
+   "pos": "F",
    "status": "Out",
-   "injury": "Left Shoulder",
+   "injury": "Left Calf",
    "return_date": "2026-12-08",
    "days_out": 2,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.",
-   "note_date": "2026-12-05",
-   "fantasy_team": "Rye RSL",
+   "note": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.",
+   "note_date": "2026-11-23",
+   "fantasy_team": "NAWSectual",
    "on_ir": false,
    "per_game": {
-    "FPTS": 28.7,
-    "PTS": 13.2,
-    "REB": 4.1,
-    "AST": 4.5
+    "FPTS": 23.3,
+    "PTS": 14.1,
+    "REB": 2.6,
+    "AST": 2.0
    }
   },
   {
@@ -363,6 +363,22 @@
    "timeframe": "Days",
    "note": "Dort (shoulder) won't return to Friday's game against the 76ers.",
    "note_date": "2026-12-05",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Scotty Pippen Jr.",
+   "nba_team": "MEM",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Back",
+   "return_date": "2026-12-08",
+   "days_out": 2,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Pippen (back) is out for Wednesday's game against the Clippers.",
+   "note_date": "2026-11-24",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -405,6 +421,48 @@
    "per_game": null
   },
   {
+   "name": "Cade Cunningham",
+   "nba_team": "DET",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Right Knee",
+   "return_date": "2026-12-10",
+   "days_out": 4,
+   "games_missed": 0,
+   "timeframe": "1 week",
+   "note": "Cunningham (knee) won't play Saturday against the Celtics.",
+   "note_date": "2026-12-04",
+   "fantasy_team": "Rye RSL",
+   "on_ir": false,
+   "per_game": {
+    "FPTS": 49.2,
+    "PTS": 24.4,
+    "REB": 5.3,
+    "AST": 9.1
+   }
+  },
+  {
+   "name": "Damian Lillard",
+   "nba_team": "POR",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Right Calf",
+   "return_date": "2026-12-10",
+   "days_out": 4,
+   "games_missed": 0,
+   "timeframe": "1 week",
+   "note": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
+   "note_date": "2026-12-05",
+   "fantasy_team": "Kuminga Lot",
+   "on_ir": false,
+   "per_game": {
+    "FPTS": 34.5,
+    "PTS": 21.2,
+    "REB": 3.5,
+    "AST": 5.1
+   }
+  },
+  {
    "name": "Evan Mobley",
    "nba_team": "CLE",
    "pos": "C",
@@ -424,6 +482,43 @@
     "REB": 8.7,
     "AST": 3.6
    }
+  },
+  {
+   "name": "Jalen Duren",
+   "nba_team": "DET",
+   "pos": "C",
+   "status": "Out",
+   "injury": "Left Ankle",
+   "return_date": "2026-12-10",
+   "days_out": 4,
+   "games_missed": 0,
+   "timeframe": "1 week",
+   "note": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
+   "note_date": "2026-12-02",
+   "fantasy_team": "RayJayDaPawnSTAH",
+   "on_ir": false,
+   "per_game": {
+    "FPTS": 41.0,
+    "PTS": 19.4,
+    "REB": 11.2,
+    "AST": 2.3
+   }
+  },
+  {
+   "name": "Javonte Green",
+   "nba_team": "DET",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "injury": "Left Groin",
+   "return_date": "2026-12-10",
+   "days_out": 4,
+   "games_missed": 0,
+   "timeframe": "1 week",
+   "note": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
+   "note_date": "2026-12-06",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
   },
   {
    "name": "Jaylen Clark",
@@ -472,6 +567,27 @@
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
+  },
+  {
+   "name": "Jrue Holiday",
+   "nba_team": "POR",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "injury": "Left Shoulder",
+   "return_date": "2026-12-10",
+   "days_out": 4,
+   "games_missed": 0,
+   "timeframe": "1 week",
+   "note": "Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.",
+   "note_date": "2026-12-06",
+   "fantasy_team": "Rye RSL",
+   "on_ir": false,
+   "per_game": {
+    "FPTS": 28.7,
+    "PTS": 13.2,
+    "REB": 4.1,
+    "AST": 4.5
+   }
   },
   {
    "name": "LaMelo Ball",
@@ -553,6 +669,22 @@
    "per_game": null
   },
   {
+   "name": "Yang Hansen",
+   "nba_team": "POR",
+   "pos": "C",
+   "status": "Out",
+   "injury": "Left Ankle",
+   "return_date": "2026-12-10",
+   "days_out": 4,
+   "games_missed": 0,
+   "timeframe": "1 week",
+   "note": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
+   "note_date": "2026-12-05",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Yanic Konan Niederhauser",
    "nba_team": "LAC",
    "pos": "C",
@@ -567,27 +699,6 @@
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
-  },
-  {
-   "name": "Damian Lillard",
-   "nba_team": "POR",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Right Calf",
-   "return_date": "2026-12-12",
-   "days_out": 6,
-   "games_missed": 1,
-   "timeframe": "1 week",
-   "note": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
-   "note_date": "2026-12-05",
-   "fantasy_team": "Kuminga Lot",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 34.5,
-    "PTS": 21.2,
-    "REB": 3.5,
-    "AST": 5.1
-   }
   },
   {
    "name": "Dean Wade",
@@ -659,27 +770,6 @@
    }
   },
   {
-   "name": "Jerami Grant",
-   "nba_team": "MEM",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Left Calf",
-   "return_date": "2026-12-12",
-   "days_out": 6,
-   "games_missed": 1,
-   "timeframe": "1 week",
-   "note": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.",
-   "note_date": "2026-11-23",
-   "fantasy_team": "NAWSectual",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 23.3,
-    "PTS": 14.1,
-    "REB": 2.6,
-    "AST": 2.0
-   }
-  },
-  {
    "name": "Kon Knueppel",
    "nba_team": "CHA",
    "pos": "G",
@@ -698,59 +788,6 @@
     "PTS": 18.7,
     "REB": 5.4,
     "AST": 3.5
-   }
-  },
-  {
-   "name": "Scotty Pippen Jr.",
-   "nba_team": "MEM",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Back",
-   "return_date": "2026-12-12",
-   "days_out": 6,
-   "games_missed": 1,
-   "timeframe": "1 week",
-   "note": "Pippen (back) is out for Wednesday's game against the Clippers.",
-   "note_date": "2026-11-24",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Yang Hansen",
-   "nba_team": "POR",
-   "pos": "C",
-   "status": "Out",
-   "injury": "Left Ankle",
-   "return_date": "2026-12-12",
-   "days_out": 6,
-   "games_missed": 1,
-   "timeframe": "1 week",
-   "note": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
-   "note_date": "2026-12-05",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Cade Cunningham",
-   "nba_team": "DET",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Right Knee",
-   "return_date": "2026-12-13",
-   "days_out": 7,
-   "games_missed": 1,
-   "timeframe": "1 week",
-   "note": "Cunningham (knee) won't play Saturday against the Celtics.",
-   "note_date": "2026-12-04",
-   "fantasy_team": "Rye RSL",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 49.2,
-    "PTS": 24.4,
-    "REB": 5.3,
-    "AST": 9.1
    }
   },
   {
@@ -773,43 +810,6 @@
     "REB": 7.3,
     "AST": 1.9
    }
-  },
-  {
-   "name": "Jalen Duren",
-   "nba_team": "DET",
-   "pos": "C",
-   "status": "Out",
-   "injury": "Left Ankle",
-   "return_date": "2026-12-13",
-   "days_out": 7,
-   "games_missed": 1,
-   "timeframe": "1 week",
-   "note": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
-   "note_date": "2026-12-02",
-   "fantasy_team": "RayJayDaPawnSTAH",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 41.0,
-    "PTS": 19.4,
-    "REB": 11.2,
-    "AST": 2.3
-   }
-  },
-  {
-   "name": "Javonte Green",
-   "nba_team": "DET",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Left Groin",
-   "return_date": "2026-12-13",
-   "days_out": 7,
-   "games_missed": 1,
-   "timeframe": "1 week",
-   "note": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
-   "note_date": "2026-12-06",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
   },
   {
    "name": "Jayden Quaintance",
