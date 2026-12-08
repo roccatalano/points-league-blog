@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-08T15:14:55.585426+00:00",
+ "updated_utc": "2026-12-08T19:45:50.941177+00:00",
  "today_et": "2026-12-08",
  "players": [
   {
@@ -77,38 +77,17 @@
    "per_game": null
   },
   {
-   "name": "Ty Jerome",
-   "nba_team": "MEM",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "injury": "Hamstring",
-   "return_date": "2026-12-08",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
-   "note_date": "2026-12-07",
-   "fantasy_team": "Joseph's Scary Team",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 39.0,
-    "PTS": 22.2,
-    "REB": 3.5,
-    "AST": 5.5
-   }
-  },
-  {
    "name": "Bennedict Mathurin",
    "nba_team": "NO",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Left Foot",
    "return_date": "2026-12-10",
    "days_out": 2,
    "games_missed": 0,
    "timeframe": "Days",
    "note": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
-   "note_date": "2026-12-07",
+   "note_date": "2026-12-08",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -181,13 +160,13 @@
    "nba_team": "PHI",
    "pos": "F",
    "status": "Out",
-   "injury": "Illness",
+   "injury": "Hamstring",
    "return_date": "2026-12-10",
    "days_out": 2,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Wade (illness) did not participate in Monday's practice, per Kyle Neubeck of AllPHLY.com",
-   "note_date": "2026-12-07",
+   "note": "Wade (hamstring/illness) didn't practice Tuesday, Ky Carlin of USA Today reports.",
+   "note_date": "2026-12-08",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -254,14 +233,14 @@
    "name": "Gary Payton II",
    "nba_team": "GS",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Left Knee",
    "return_date": "2026-12-10",
    "days_out": 2,
    "games_missed": 0,
    "timeframe": "Days",
    "note": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
-   "note_date": "2026-12-07",
+   "note_date": "2026-12-08",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -376,8 +355,8 @@
    "days_out": 2,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Brown (hamstring) didn't participate in Monday's practice, Kyle Neubeck of AllPHLY.com reports.",
-   "note_date": "2026-12-07",
+   "note": "Brown (hamstring) was a partial participant in Tuesday's practice, Ky Carlin of USA Today reports.",
+   "note_date": "2026-12-08",
    "fantasy_team": "Kawhi Me A River",
    "on_ir": false,
    "per_game": {
@@ -497,14 +476,14 @@
    "name": "Karlo Matkovic",
    "nba_team": "NO",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Left Achilles",
    "return_date": "2026-12-10",
    "days_out": 2,
    "games_missed": 0,
    "timeframe": "Days",
    "note": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
-   "note_date": "2026-12-07",
+   "note_date": "2026-12-08",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -743,6 +722,27 @@
    "per_game": null
   },
   {
+   "name": "Ty Jerome",
+   "nba_team": "MEM",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Right Hamstring",
+   "return_date": "2026-12-11",
+   "days_out": 3,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
+   "note_date": "2026-12-08",
+   "fantasy_team": "Joseph's Scary Team",
+   "on_ir": false,
+   "per_game": {
+    "FPTS": 39.0,
+    "PTS": 22.2,
+    "REB": 3.5,
+    "AST": 5.5
+   }
+  },
+  {
    "name": "Felix Okpara",
    "nba_team": "WSH",
    "pos": "F",
@@ -838,6 +838,22 @@
    }
   },
   {
+   "name": "Luke Kornet",
+   "nba_team": "SA",
+   "pos": "C",
+   "status": "Out",
+   "injury": "Personal",
+   "return_date": "2026-12-13",
+   "days_out": 5,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
+   "note_date": "2026-12-08",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Tobias Harris",
    "nba_team": "SA",
    "pos": "F",
@@ -873,27 +889,6 @@
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
-  },
-  {
-   "name": "Jaren Jackson Jr.",
-   "nba_team": "UTAH",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Right Knee",
-   "return_date": "2026-12-14",
-   "days_out": 6,
-   "games_missed": 2,
-   "timeframe": "1 week",
-   "note": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
-   "note_date": "2026-10-27",
-   "fantasy_team": "Kream team",
-   "on_ir": true,
-   "per_game": {
-    "FPTS": 35.4,
-    "PTS": 20.7,
-    "REB": 5.5,
-    "AST": 2.1
-   }
   },
   {
    "name": "Jonathan Isaac",
@@ -1193,6 +1188,27 @@
    "per_game": null
   },
   {
+   "name": "Jaren Jackson Jr.",
+   "nba_team": "UTAH",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Right Knee",
+   "return_date": "2026-12-23",
+   "days_out": 15,
+   "games_missed": 6,
+   "timeframe": "2-4 weeks",
+   "note": "Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City.",
+   "note_date": "2026-12-08",
+   "fantasy_team": "Kream team",
+   "on_ir": true,
+   "per_game": {
+    "FPTS": 35.4,
+    "PTS": 20.7,
+    "REB": 5.5,
+    "AST": 2.1
+   }
+  },
+  {
    "name": "Taurean Prince",
    "nba_team": "DET",
    "pos": "F",
@@ -1345,8 +1361,8 @@
    "days_out": 27,
    "games_missed": 12,
    "timeframe": "2-4 weeks",
-   "note": "Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of ESPN reports.",
-   "note_date": "2026-11-11",
+   "note": "Markkanen (hand) is participating in portions of practice as he continues to progress in his recovery, Ben Anderson of KSL News Salt Lake City reports.",
+   "note_date": "2026-12-08",
    "fantasy_team": "Kuminga Lot",
    "on_ir": true,
    "per_game": {
