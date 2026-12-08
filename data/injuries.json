@@ -1,110 +1,26 @@
 {
- "updated_utc": "2026-12-07T21:48:51.187028+00:00",
+ "updated_utc": "2026-12-08T03:57:49.565903+00:00",
  "today_et": "2026-12-07",
  "players": [
   {
-   "name": "Coby White",
-   "nba_team": "CHA",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "injury": "Back",
-   "return_date": "2026-12-07",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "White (back) is listed as questionable for Monday's game in Toronto.",
-   "note_date": "2026-12-06",
-   "fantasy_team": "coachcainzey",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 29.9,
-    "PTS": 18.8,
-    "REB": 3.4,
-    "AST": 4.4
-   }
-  },
-  {
-   "name": "Giannis Antetokounmpo",
-   "nba_team": "MIA",
+   "name": "Cedric Coward",
+   "nba_team": "MEM",
    "pos": "F",
    "status": "Day-To-Day",
-   "injury": "Left Toe",
-   "return_date": "2026-12-07",
-   "days_out": 0,
+   "injury": "Right Calf",
+   "return_date": "2026-12-08",
+   "days_out": 1,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Antetokounmpo (toe) is listed as questionable for Monday's game against the Pacers.",
-   "note_date": "2026-12-06",
-   "fantasy_team": "Big Herro Glick",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 55.7,
-    "PTS": 30.0,
-    "REB": 12.2,
-    "AST": 5.6
-   }
-  },
-  {
-   "name": "Pelle Larsson",
-   "nba_team": "MIA",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "injury": "Right Ankle",
-   "return_date": "2026-12-07",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Larsson (ankle) has been upgraded to probable for Monday's game against the Pacers.",
+   "note": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
    "note_date": "2026-12-07",
-   "fantasy_team": "RayJayDaPawnSTAH",
+   "fantasy_team": "No Scrubs",
    "on_ir": false,
    "per_game": {
-    "FPTS": 22.4,
-    "PTS": 11.1,
-    "REB": 3.2,
-    "AST": 3.4
-   }
-  },
-  {
-   "name": "RJ Barrett",
-   "nba_team": "TOR",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Right Hamstring",
-   "return_date": "2026-12-07",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Barrett (hamstring) is listed as questionable for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
-   "note_date": "2026-12-06",
-   "fantasy_team": "Ant Social Behaviour",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 33.4,
-    "PTS": 20.3,
-    "REB": 6.0,
-    "AST": 4.1
-   }
-  },
-  {
-   "name": "Stephen Curry",
-   "nba_team": "GS",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Right Abdomen",
-   "return_date": "2026-12-07",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Head coach Steve Kerr said Saturday that Curry (abdomen) will be listed as questionable for Monday's game against the Pelicans, Luca Evans of the San Francisco Chronicle reports.",
-   "note_date": "2026-12-05",
-   "fantasy_team": "Kream team",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 43.5,
-    "PTS": 26.6,
-    "REB": 4.0,
-    "AST": 4.7
+    "FPTS": 32.4,
+    "PTS": 15.5,
+    "REB": 7.4,
+    "AST": 3.1
    }
   },
   {
@@ -124,8 +40,8 @@
    "per_game": null
   },
   {
-   "name": "Tobias Harris",
-   "nba_team": "SA",
+   "name": "Jerami Grant",
+   "nba_team": "MEM",
    "pos": "F",
    "status": "Out",
    "injury": "Left Calf",
@@ -133,15 +49,52 @@
    "days_out": 1,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Harris (calf) was a full participant in Sunday's practice, Tom Orsborn of the San Antonio Express-News reports.",
-   "note_date": "2026-12-06",
-   "fantasy_team": "Joseph's Scary Team",
-   "on_ir": true,
+   "note": "Grant (calf) is listed as questionable for Tuesday's game against the Spurs.",
+   "note_date": "2026-12-07",
+   "fantasy_team": "NAWSectual",
+   "on_ir": false,
    "per_game": {
-    "FPTS": 30.1,
-    "PTS": 14.5,
-    "REB": 5.7,
-    "AST": 2.6
+    "FPTS": 23.3,
+    "PTS": 14.1,
+    "REB": 2.6,
+    "AST": 2.0
+   }
+  },
+  {
+   "name": "Scotty Pippen Jr.",
+   "nba_team": "MEM",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Back",
+   "return_date": "2026-12-08",
+   "days_out": 1,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
+   "note_date": "2026-12-07",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Ty Jerome",
+   "nba_team": "MEM",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "injury": "Hamstring",
+   "return_date": "2026-12-08",
+   "days_out": 1,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
+   "note_date": "2026-12-07",
+   "fantasy_team": "Joseph's Scary Team",
+   "on_ir": false,
+   "per_game": {
+    "FPTS": 39.0,
+    "PTS": 22.2,
+    "REB": 3.5,
+    "AST": 5.5
    }
   },
   {
@@ -314,6 +267,27 @@
    "per_game": null
   },
   {
+   "name": "Giannis Antetokounmpo",
+   "nba_team": "MIA",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "injury": "Left Toe",
+   "return_date": "2026-12-10",
+   "days_out": 3,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
+   "note_date": "2026-12-08",
+   "fantasy_team": "Big Herro Glick",
+   "on_ir": false,
+   "per_game": {
+    "FPTS": 55.7,
+    "PTS": 30.0,
+    "REB": 12.2,
+    "AST": 5.6
+   }
+  },
+  {
    "name": "Jaden McDaniels",
    "nba_team": "MIN",
    "pos": "F",
@@ -478,6 +452,27 @@
    "per_game": null
   },
   {
+   "name": "Josh Giddey",
+   "nba_team": "CHI",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Hamstring",
+   "return_date": "2026-12-10",
+   "days_out": 3,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
+   "note_date": "2026-12-07",
+   "fantasy_team": "coachcainzey",
+   "on_ir": false,
+   "per_game": {
+    "FPTS": 37.8,
+    "PTS": 13.8,
+    "REB": 7.5,
+    "AST": 9.3
+   }
+  },
+  {
    "name": "Jrue Holiday",
    "nba_team": "POR",
    "pos": "G",
@@ -513,6 +508,27 @@
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
+  },
+  {
+   "name": "Klay Thompson",
+   "nba_team": "MIA",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "injury": "Left Ankle",
+   "return_date": "2026-12-10",
+   "days_out": 3,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle.",
+   "note_date": "2026-12-08",
+   "fantasy_team": "No Scrubs",
+   "on_ir": false,
+   "per_game": {
+    "FPTS": 22.5,
+    "PTS": 13.6,
+    "REB": 2.0,
+    "AST": 1.9
+   }
   },
   {
    "name": "LaMelo Ball",
@@ -647,6 +663,27 @@
    }
   },
   {
+   "name": "RJ Barrett",
+   "nba_team": "TOR",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Hamstring",
+   "return_date": "2026-12-10",
+   "days_out": 3,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Barrett (hamstring) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+   "note_date": "2026-12-07",
+   "fantasy_team": "Ant Social Behaviour",
+   "on_ir": false,
+   "per_game": {
+    "FPTS": 33.4,
+    "PTS": 20.3,
+    "REB": 6.0,
+    "AST": 4.1
+   }
+  },
+  {
    "name": "Svi Mykhailiuk",
    "nba_team": "UTAH",
    "pos": "G",
@@ -727,27 +764,6 @@
    "per_game": null
   },
   {
-   "name": "Jerami Grant",
-   "nba_team": "MEM",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Left Calf",
-   "return_date": "2026-12-12",
-   "days_out": 5,
-   "games_missed": 1,
-   "timeframe": "1 week",
-   "note": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.",
-   "note_date": "2026-11-23",
-   "fantasy_team": "NAWSectual",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 23.3,
-    "PTS": 14.1,
-    "REB": 2.6,
-    "AST": 2.0
-   }
-  },
-  {
    "name": "Kon Knueppel",
    "nba_team": "CHA",
    "pos": "G",
@@ -767,22 +783,6 @@
     "REB": 5.4,
     "AST": 3.5
    }
-  },
-  {
-   "name": "Scotty Pippen Jr.",
-   "nba_team": "MEM",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Back",
-   "return_date": "2026-12-12",
-   "days_out": 5,
-   "games_missed": 1,
-   "timeframe": "1 week",
-   "note": "Pippen (back) is out for Wednesday's game against the Clippers.",
-   "note_date": "2026-11-24",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
   },
   {
    "name": "Caleb Wilson",
@@ -840,6 +840,27 @@
     "PTS": 24.4,
     "REB": 6.3,
     "AST": 3.3
+   }
+  },
+  {
+   "name": "Tobias Harris",
+   "nba_team": "SA",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Left Calf",
+   "return_date": "2026-12-13",
+   "days_out": 6,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
+   "note_date": "2026-12-07",
+   "fantasy_team": "Joseph's Scary Team",
+   "on_ir": true,
+   "per_game": {
+    "FPTS": 30.1,
+    "PTS": 14.5,
+    "REB": 5.7,
+    "AST": 2.6
    }
   },
   {
