@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-09T13:11:48+00:00",
+ "updated_utc": "2026-12-10T04:23:49+00:00",
  "fa_points_per_game": 23.8,
  "fa_points_per_day": 11.42,
  "fa_pool": 10,
@@ -570,7 +570,7 @@
   }
  ],
  "pickups": {
-  "count": 209,
+  "count": 210,
   "best": [
    {
     "player": "Davion Mitchell",
@@ -2857,6 +2857,16 @@
     "per_start": null
    },
    {
+    "player": "Buddy Hield",
+    "team": "Downtown Euros",
+    "bid": 0,
+    "type": "free agent",
+    "date": "2026-12-09",
+    "starts": 0,
+    "fpts": 0.0,
+    "per_start": null
+   },
+   {
     "player": "Anfernee Simons",
     "team": "Spicy town Mayo",
     "bid": 0,
@@ -2882,7 +2892,7 @@
    },
    {
     "team": "Downtown Euros",
-    "pickups": 19,
+    "pickups": 20,
     "fpts": 2228.0,
     "faab": 0
    },
@@ -2955,7 +2965,7 @@
   ]
  },
  "drops": {
-  "count": 180,
+  "count": 181,
   "all": [
    {
     "player": "Davion Mitchell",
@@ -4022,7 +4032,7 @@
    {
     "player": "Kris Murray",
     "team": "Spicy town Mayo",
-    "now": "Downtown Euros",
+    "now": "free agent",
     "date": "2026-11-30",
     "games": 4,
     "fpts": 80.0,
@@ -4139,7 +4149,7 @@
    {
     "player": "Buddy Hield",
     "team": "coachcainzey",
-    "now": "free agent",
+    "now": "Downtown Euros",
     "date": "2026-12-01",
     "games": 2,
     "fpts": 51.0,
@@ -4148,7 +4158,7 @@
    {
     "player": "Buddy Hield",
     "team": "Big Herro Glick",
-    "now": "free agent",
+    "now": "Downtown Euros",
     "date": "2026-12-03",
     "games": 2,
     "fpts": 51.0,
@@ -4292,7 +4302,7 @@
    {
     "player": "Buddy Hield",
     "team": "Joseph's Scary Team",
-    "now": "free agent",
+    "now": "Downtown Euros",
     "date": "2026-12-06",
     "games": 1,
     "fpts": 17.0,
@@ -4571,6 +4581,15 @@
    {
     "player": "Nic Claxton",
     "team": "Big Herro Glick",
+    "now": "free agent",
+    "date": "2026-12-09",
+    "games": 0,
+    "fpts": 0,
+    "per_game": null
+   },
+   {
+    "player": "Kris Murray",
+    "team": "Downtown Euros",
     "now": "free agent",
     "date": "2026-12-09",
     "games": 0,
