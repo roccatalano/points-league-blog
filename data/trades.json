@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-10T04:23:49+00:00",
+ "updated_utc": "2026-12-10T19:59:15+00:00",
  "fa_points_per_game": 23.8,
  "fa_points_per_day": 11.42,
  "fa_pool": 10,
@@ -36,7 +36,7 @@
    "post": "2026-10-30-trade",
    "so_far": {
     "from": "2026-10-30",
-    "days": 40,
+    "days": 41,
     "points": {
      "Joseph's Scary Team": 852.0,
      "coachcainzey": 606.0
@@ -46,8 +46,8 @@
      "coachcainzey": -246.0
     },
     "per_week": {
-     "Joseph's Scary Team": 43.0,
-     "coachcainzey": -43.0
+     "Joseph's Scary Team": 42.0,
+     "coachcainzey": -42.0
     },
     "games": {
      "Joseph's Scary Team": 27,
@@ -240,6 +240,10 @@
      [
       "2026-12-08",
       246.0
+     ],
+     [
+      "2026-12-09",
+      246.0
      ]
     ],
     "grade": {
@@ -323,7 +327,7 @@
    "post": "2026-10-20-trade",
    "so_far": {
     "from": "2026-10-20",
-    "days": 50,
+    "days": 51,
     "points": {
      "Kream team": 50.0,
      "coachcainzey": 76.0
@@ -556,6 +560,10 @@
      ],
      [
       "2026-12-08",
+      -26.0
+     ],
+     [
+      "2026-12-09",
       -26.0
      ]
     ],
@@ -3987,7 +3995,7 @@
    {
     "player": "Jamal Shead",
     "team": "Ant Social Behaviour",
-    "now": "coachcainzey",
+    "now": "free agent",
     "date": "2026-11-29",
     "games": 3,
     "fpts": 91.0,
