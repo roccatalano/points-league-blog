@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-16T15:48:00+00:00",
+ "updated_utc": "2026-12-16T22:51:51+00:00",
  "fa_points_per_game": 23.5,
  "fa_points_per_day": 11.28,
  "fa_pool": 10,
@@ -626,7 +626,7 @@
   }
  ],
  "pickups": {
-  "count": 221,
+  "count": 222,
   "best": [
    {
     "player": "Davion Mitchell",
@@ -3033,6 +3033,16 @@
     "per_start": null
    },
    {
+    "player": "Baylor Scheierman",
+    "team": "Downtown Euros",
+    "bid": 0,
+    "type": "free agent",
+    "date": "2026-12-16",
+    "starts": 0,
+    "fpts": 0.0,
+    "per_start": null
+   },
+   {
     "player": "Anfernee Simons",
     "team": "Spicy town Mayo",
     "bid": 0,
@@ -3058,7 +3068,7 @@
    },
    {
     "team": "Downtown Euros",
-    "pickups": 22,
+    "pickups": 23,
     "fpts": 2626.0,
     "faab": 0
    },
@@ -3131,7 +3141,7 @@
   ]
  },
  "drops": {
-  "count": 190,
+  "count": 191,
   "all": [
    {
     "player": "Davion Mitchell",
@@ -4837,6 +4847,15 @@
    {
     "player": "Caleb Martin",
     "team": "Kuminga Lot",
+    "now": "free agent",
+    "date": "2026-12-16",
+    "games": 0,
+    "fpts": 0,
+    "per_game": null
+   },
+   {
+    "player": "Ja'Kobi Gillespie",
+    "team": "Downtown Euros",
     "now": "free agent",
     "date": "2026-12-16",
     "games": 0,
