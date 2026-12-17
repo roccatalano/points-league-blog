@@ -26,6 +26,19 @@
    "accepted_utc": "2026-10-30T04:00:00+00:00",
    "processed_utc": "2026-10-30T04:00:00+00:00",
    "source": "daily rosters"
+  },
+  "roster:2026-12-16:4432174-5105839": {
+   "gets": {
+    "2": [
+     4432174
+    ],
+    "11": [
+     5105839
+    ]
+   },
+   "accepted_utc": "2026-12-16T05:00:00+00:00",
+   "processed_utc": "2026-12-16T05:00:00+00:00",
+   "source": "daily rosters"
   }
  },
  "_scanned_full": true,
@@ -1756,6 +1769,20 @@
    "bid": 0,
    "type": "FREEAGENT",
    "date_utc": "2026-12-16T21:28:02.483000+00:00"
+  },
+  "00c531ca-f3e5-435b-8ad7-36ca90b5bd0e:2530530": {
+   "team": 1,
+   "player": 2530530,
+   "bid": 0,
+   "type": "FREEAGENT",
+   "date_utc": "2026-12-17T04:05:12.087000+00:00"
+  },
+  "115948ad-9281-43ff-a5b4-c2cff035515f:4873153": {
+   "team": 16,
+   "player": 4873153,
+   "bid": 0,
+   "type": "FREEAGENT",
+   "date_utc": "2026-12-17T06:13:47.993000+00:00"
   }
  },
  "_drops": {
@@ -2843,6 +2870,16 @@
    "team": 10,
    "player": 5107968,
    "date_utc": "2026-12-16T21:28:02.483000+00:00"
+  },
+  "00c531ca-f3e5-435b-8ad7-36ca90b5bd0e:5041951": {
+   "team": 1,
+   "player": 5041951,
+   "date_utc": "2026-12-17T04:05:12.087000+00:00"
+  },
+  "115948ad-9281-43ff-a5b4-c2cff035515f:4277956": {
+   "team": 16,
+   "player": 4277956,
+   "date_utc": "2026-12-17T06:13:47.993000+00:00"
   }
  },
  "roster:2026-10-30:4871145-5093267-5203685-6442": {
@@ -3058,5 +3095,37 @@
    ]
   }
  },
- "_scanned_full_v2": true
+ "_scanned_full_v2": true,
+ "roster:2026-12-16:4432174-5105839": {
+  "first_seen": "2026-12-17",
+  "history": [
+   [
+    "2026-12-17",
+    0.0,
+    0.0
+   ]
+  ],
+  "at_time": {
+   "Ant Social Behaviour": {
+    "exp_wins": 0.0,
+    "weekly_points": 0.0
+   },
+   "Spicy town Mayo": {
+    "exp_wins": 0.0,
+    "weekly_points": 0.0
+   }
+  },
+  "at_time_source": "model on 2026-12-17 (trade made before the tracker started)",
+  "now": {
+   "date": "2026-12-17",
+   "Ant Social Behaviour": {
+    "exp_wins": 0.0,
+    "weekly_points": 0.0
+   },
+   "Spicy town Mayo": {
+    "exp_wins": 0.0,
+    "weekly_points": 0.0
+   }
+  }
+ }
 }
