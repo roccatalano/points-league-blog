@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-19T15:59:36+00:00",
+ "updated_utc": "2026-12-19T19:40:32+00:00",
  "fa_points_per_game": 23.0,
  "fa_points_per_day": 11.04,
  "fa_pool": 10,
@@ -5154,6 +5154,13 @@
   ]
  },
  "rejected": [
+  {
+   "date": "2026-12-19T16:22:25.783000+00:00",
+   "outcome": "declined",
+   "by": "Ant Social Behaviour",
+   "proposed_by": null,
+   "gets": null
+  },
   {
    "date": "2026-12-18T22:37:31.722000+00:00",
    "outcome": "withdrawn",

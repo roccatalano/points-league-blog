@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-19T15:59:40.545332+00:00",
+ "updated_utc": "2026-12-19T19:40:36.294757+00:00",
  "today_et": "2026-12-19",
  "players": [
   {
@@ -12,7 +12,7 @@
    "days_out": 0,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Miller exited Friday's 121-109 win over the Thunder at halftime due to concussion-like symptoms, ending the game with seven points (2-9 FG, 1-6 3Pt, 2-2 FT), five rebounds and four assists across 16 minutes.",
+   "note": "Miller (concussion-like symptoms) is listed as probable for Saturday's game against the Trail Blazers.",
    "note_date": "2026-12-19",
    "fantasy_team": "coachcainzey",
    "on_ir": false,
@@ -40,24 +40,24 @@
    "per_game": null
   },
   {
-   "name": "Derrick Jones Jr.",
-   "nba_team": "DEN",
-   "pos": "F",
+   "name": "Josh Giddey",
+   "nba_team": "CHI",
+   "pos": "G",
    "status": "Day-To-Day",
-   "injury": "Not Injury Related",
+   "injury": "Left Shoulder",
    "return_date": "2026-12-19",
    "days_out": 0,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Jones (trade pending) is listed as questionable for Saturday's game against the Lakers.",
+   "note": "Giddey accounted for 13 points (6-11 FG, 1-2 3Pt, 0-1 FT), 10 rebounds, 10 assists and two steals across 33 minutes in Friday's 111-107 win over the Spurs.",
    "note_date": "2026-12-19",
-   "fantasy_team": "Rye RSL",
+   "fantasy_team": "coachcainzey",
    "on_ir": false,
    "per_game": {
-    "FPTS": 22.1,
-    "PTS": 9.9,
-    "REB": 3.9,
-    "AST": 1.1
+    "FPTS": 37.4,
+    "PTS": 13.7,
+    "REB": 7.6,
+    "AST": 9.1
    }
   },
   {
@@ -79,27 +79,6 @@
     "PTS": 13.2,
     "REB": 4.1,
     "AST": 4.5
-   }
-  },
-  {
-   "name": "Kris Dunn",
-   "nba_team": "DEN",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "injury": "Not Injury Related",
-   "return_date": "2026-12-19",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Dunn (trade) is questionable for Saturday's game against the Lakers.",
-   "note_date": "2026-12-19",
-   "fantasy_team": "NAWSectual",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 20.5,
-    "PTS": 5.8,
-    "REB": 3.4,
-    "AST": 3.4
    }
   },
   {
@@ -151,27 +130,6 @@
    "per_game": null
   },
   {
-   "name": "Rui Hachimura",
-   "nba_team": "DEN",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Not Injury Related",
-   "return_date": "2026-12-19",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers.",
-   "note_date": "2026-12-19",
-   "fantasy_team": "Kuminga Lot",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 25.0,
-    "PTS": 13.6,
-    "REB": 5.3,
-    "AST": 1.4
-   }
-  },
-  {
    "name": "Sergio de Larrea",
    "nba_team": "DAL",
    "pos": "F",
@@ -181,24 +139,8 @@
    "days_out": 0,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "De Larrea (knee) is listed as questionable for Saturday's game against the Bulls.",
-   "note_date": "2026-12-18",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Tarik Biberovic",
-   "nba_team": "DAL",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Right Heel",
-   "return_date": "2026-12-19",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Biberovic (heel) is doubtful to play Saturday against the Bulls.",
-   "note_date": "2026-12-18",
+   "note": "De Larrea (knee) is listed as doubtful for Saturday's game against the Bulls.",
+   "note_date": "2026-12-19",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -213,7 +155,7 @@
    "days_out": 0,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.",
+   "note": "Carter (ankle) is listed as questionable for Saturday's game in Atlanta.",
    "note_date": "2026-12-19",
    "fantasy_team": "NAWSectual",
    "on_ir": false,
@@ -292,27 +234,6 @@
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
-  },
-  {
-   "name": "Ajay Mitchell",
-   "nba_team": "OKC",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "injury": "Left Knee",
-   "return_date": "2026-12-20",
-   "days_out": 1,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Mitchell exited Friday's 121-109 loss to the Hornets in the second quarter and did not return due to an apparent left knee injury, finishing with 12 points (5-7 FG, 1-3 3Pt, 1-2 FT), four assists, two rebounds and one steal across 15 minutes.",
-   "note_date": "2026-12-19",
-   "fantasy_team": "RayJayDaPawnSTAH",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 31.7,
-    "PTS": 16.7,
-    "REB": 3.7,
-    "AST": 4.0
-   }
   },
   {
    "name": "Alex Caruso",
@@ -935,7 +856,7 @@
    "note": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
    "note_date": "2026-10-29",
    "fantasy_team": "Ant Social Behaviour",
-   "on_ir": true,
+   "on_ir": false,
    "per_game": {
     "FPTS": 48.1,
     "PTS": 30.9,
@@ -1138,6 +1059,22 @@
     "REB": 4.1,
     "AST": 4.9
    }
+  },
+  {
+   "name": "Tarik Biberovic",
+   "nba_team": "DAL",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Right Heel",
+   "return_date": "2026-12-22",
+   "days_out": 3,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Biberovic (heel) has been ruled out for Saturday's game against Chicago.",
+   "note_date": "2026-12-19",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
   },
   {
    "name": "Trayce Jackson-Davis",
@@ -1560,7 +1497,7 @@
    "note": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
    "note_date": "2026-10-31",
    "fantasy_team": "Ant Social Behaviour",
-   "on_ir": false,
+   "on_ir": true,
    "per_game": {
     "FPTS": 37.3,
     "PTS": 15.8,
@@ -2055,6 +1992,27 @@
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
+  },
+  {
+   "name": "Ajay Mitchell",
+   "nba_team": "OKC",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Left Knee",
+   "return_date": "2027-10-01",
+   "days_out": 286,
+   "games_missed": 55,
+   "timeframe": "Season",
+   "note": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports.",
+   "note_date": "2026-12-19",
+   "fantasy_team": "RayJayDaPawnSTAH",
+   "on_ir": false,
+   "per_game": {
+    "FPTS": 31.7,
+    "PTS": 16.7,
+    "REB": 3.7,
+    "AST": 4.0
+   }
   },
   {
    "name": "Ariel Hukporti",
