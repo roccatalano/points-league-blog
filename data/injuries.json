@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-19T05:34:32.577095+00:00",
+ "updated_utc": "2026-12-19T11:25:25.619917+00:00",
  "today_et": "2026-12-19",
  "players": [
   {
@@ -130,14 +130,9 @@
    "timeframe": "Days",
    "note": "Thybulle (knee) will not return to Friday's game at Minnesota, Thuc Nhi Nguyen of the Los Angeles Times reports. He'll finish with two steals in six minutes.",
    "note_date": "2026-12-19",
-   "fantasy_team": "Downtown Euros",
+   "fantasy_team": null,
    "on_ir": false,
-   "per_game": {
-    "FPTS": 21.2,
-    "PTS": 6.4,
-    "REB": 2.4,
-    "AST": 1.1
-   }
+   "per_game": null
   },
   {
    "name": "Noa Essengue",
@@ -294,14 +289,9 @@
    "timeframe": "Days",
    "note": "Wiggins (Achilles) won't play in Saturday's game against the Magic, Brad Rowland of the Locked On Podcast Network reports.",
    "note_date": "2026-12-18",
-   "fantasy_team": "Joseph's Scary Team",
+   "fantasy_team": null,
    "on_ir": false,
-   "per_game": {
-    "FPTS": 22.2,
-    "PTS": 12.4,
-    "REB": 3.3,
-    "AST": 1.9
-   }
+   "per_game": null
   },
   {
    "name": "Ajay Mitchell",
