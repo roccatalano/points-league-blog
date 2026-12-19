@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-18T20:42:54+00:00",
+ "updated_utc": "2026-12-19T00:03:57+00:00",
  "fa_points_per_game": 23.0,
  "fa_points_per_day": 11.04,
  "fa_pool": 10,
@@ -5099,6 +5099,20 @@
   ]
  },
  "rejected": [
+  {
+   "date": "2026-12-18T22:37:31.722000+00:00",
+   "outcome": "withdrawn",
+   "by": "Big Herro Glick",
+   "proposed_by": "Big Herro Glick",
+   "gets": {
+    "RayJayDaPawnSTAH": [
+     "Jusuf Nurkic"
+    ],
+    "Big Herro Glick": [
+     "Jalen Duren"
+    ]
+   }
+  },
   {
    "date": "2026-12-16T01:48:35.082000+00:00",
    "outcome": "withdrawn",
