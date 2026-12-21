@@ -1,7 +1,7 @@
 {
- "updated_utc": "2026-12-21T17:30:05+00:00",
- "fa_points_per_game": 22.5,
- "fa_points_per_day": 10.8,
+ "updated_utc": "2026-12-21T23:46:42+00:00",
+ "fa_points_per_game": 22.6,
+ "fa_points_per_day": 10.85,
  "fa_pool": 10,
  "trades": [
   {
@@ -3432,7 +3432,7 @@
   ]
  },
  "drops": {
-  "count": 202,
+  "count": 201,
   "all": [
    {
     "player": "Davion Mitchell",
@@ -3752,7 +3752,7 @@
    {
     "player": "Egor Demin",
     "team": "Joseph's Scary Team",
-    "now": "free agent",
+    "now": "Spicy town Mayo",
     "date": "2026-10-21",
     "games": 20,
     "fpts": 389.0,
@@ -3910,15 +3910,6 @@
     "games": 15,
     "fpts": 342.0,
     "per_game": 22.8
-   },
-   {
-    "player": "Egor Demin",
-    "team": "Spicy town Mayo",
-    "now": "free agent",
-    "date": "2026-10-27",
-    "games": 17,
-    "fpts": 336.0,
-    "per_game": 19.8
    },
    {
     "player": "Trevon Brazile",
@@ -4607,7 +4598,7 @@
    {
     "player": "Egor Demin",
     "team": "RayJayDaPawnSTAH",
-    "now": "free agent",
+    "now": "Spicy town Mayo",
     "date": "2026-12-02",
     "games": 7,
     "fpts": 142.0,
