@@ -1,44 +1,7 @@
 {
- "updated_utc": "2026-12-22T12:53:50.826864+00:00",
+ "updated_utc": "2026-12-22T15:17:05.515497+00:00",
  "today_et": "2026-12-22",
  "players": [
-  {
-   "name": "Lawson Lovering",
-   "nba_team": "MEM",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "injury": "Right Toe",
-   "return_date": "2026-12-21",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
-   "note_date": "2026-12-15",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Robert Williams III",
-   "nba_team": "POR",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "injury": "Left Knee",
-   "return_date": "2026-12-21",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Williams (knee) has been ruled out for the remainder of Monday's game against Brooklyn.",
-   "note_date": "2026-12-22",
-   "fantasy_team": "NAWSectual",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 22.4,
-    "PTS": 6.4,
-    "REB": 7.0,
-    "AST": 1.0
-   }
-  },
   {
    "name": "Al Horford",
    "nba_team": "GS",
@@ -186,6 +149,27 @@
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
+  },
+  {
+   "name": "Stephen Curry",
+   "nba_team": "GS",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "injury": "Right Elbow",
+   "return_date": "2026-12-22",
+   "days_out": 0,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Curry (elbow) is questionable to face the Mavs on Tuesday.",
+   "note_date": "2026-12-22",
+   "fantasy_team": "Kream team",
+   "on_ir": false,
+   "per_game": {
+    "FPTS": 44.5,
+    "PTS": 27.4,
+    "REB": 3.9,
+    "AST": 4.7
+   }
   },
   {
    "name": "Tarik Biberovic",
@@ -843,6 +827,27 @@
    "per_game": null
   },
   {
+   "name": "Robert Williams III",
+   "nba_team": "POR",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "injury": "Left Knee",
+   "return_date": "2026-12-23",
+   "days_out": 1,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Williams (knee) has been ruled out for the remainder of Monday's game against Brooklyn.",
+   "note_date": "2026-12-22",
+   "fantasy_team": "NAWSectual",
+   "on_ir": false,
+   "per_game": {
+    "FPTS": 22.4,
+    "PTS": 6.4,
+    "REB": 7.0,
+    "AST": 1.0
+   }
+  },
+  {
    "name": "Steven Adams",
    "nba_team": "HOU",
    "pos": "C",
@@ -1153,6 +1158,22 @@
     "REB": 5.3,
     "AST": 9.1
    }
+  },
+  {
+   "name": "Lawson Lovering",
+   "nba_team": "MEM",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "injury": "Right Toe",
+   "return_date": "2026-12-27",
+   "days_out": 5,
+   "games_missed": 2,
+   "timeframe": "1 week",
+   "note": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
+   "note_date": "2026-12-15",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
   },
   {
    "name": "Taurean Prince",
