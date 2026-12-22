@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-22T05:19:50.808735+00:00",
+ "updated_utc": "2026-12-22T12:53:50.826864+00:00",
  "today_et": "2026-12-22",
  "players": [
   {
@@ -597,7 +597,7 @@
    "name": "Jaylen Wells",
    "nba_team": "MEM",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Neck",
    "return_date": "2026-12-23",
    "days_out": 1,
