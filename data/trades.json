@@ -1,7 +1,7 @@
 {
- "updated_utc": "2026-12-23T14:11:18+00:00",
- "fa_points_per_game": 23.3,
- "fa_points_per_day": 11.18,
+ "updated_utc": "2026-12-23T20:03:59+00:00",
+ "fa_points_per_game": 23.0,
+ "fa_points_per_day": 11.04,
  "fa_pool": 10,
  "trades": [
   {
@@ -826,7 +826,7 @@
   }
  ],
  "pickups": {
-  "count": 243,
+  "count": 245,
   "best": [
    {
     "player": "Davion Mitchell",
@@ -3443,6 +3443,26 @@
     "per_start": null
    },
    {
+    "player": "Aaron Nesmith",
+    "team": "Kream team",
+    "bid": 0,
+    "type": "free agent",
+    "date": "2026-12-23",
+    "starts": 0,
+    "fpts": 0.0,
+    "per_start": null
+   },
+   {
+    "player": "Mitchell Robinson",
+    "team": "Spicy town Mayo",
+    "bid": 0,
+    "type": "free agent",
+    "date": "2026-12-23",
+    "starts": 0,
+    "fpts": 0.0,
+    "per_start": null
+   },
+   {
     "player": "Anfernee Simons",
     "team": "Spicy town Mayo",
     "bid": 0,
@@ -3508,13 +3528,13 @@
    },
    {
     "team": "Spicy town Mayo",
-    "pickups": 28,
+    "pickups": 29,
     "fpts": 1879.0,
     "faab": 0
    },
    {
     "team": "Kream team",
-    "pickups": 17,
+    "pickups": 18,
     "fpts": 1812.0,
     "faab": 0
    },
@@ -3551,7 +3571,7 @@
   ]
  },
  "drops": {
-  "count": 210,
+  "count": 212,
   "all": [
    {
     "player": "Davion Mitchell",
@@ -4015,7 +4035,7 @@
    {
     "player": "Mitchell Robinson",
     "team": "RayJayDaPawnSTAH",
-    "now": "free agent",
+    "now": "Spicy town Mayo",
     "date": "2026-10-29",
     "games": 18,
     "fpts": 361.0,
@@ -4798,7 +4818,7 @@
    {
     "player": "Caleb Martin",
     "team": "Spicy town Mayo",
-    "now": "Kream team",
+    "now": "free agent",
     "date": "2026-11-25",
     "games": 7,
     "fpts": 142.0,
@@ -4906,7 +4926,7 @@
    {
     "player": "Caleb Martin",
     "team": "Kuminga Lot",
-    "now": "Kream team",
+    "now": "free agent",
     "date": "2026-12-16",
     "games": 4,
     "fpts": 93.0,
@@ -5059,7 +5079,7 @@
    {
     "player": "Aaron Nesmith",
     "team": "coachcainzey",
-    "now": "free agent",
+    "now": "Kream team",
     "date": "2026-12-18",
     "games": 2,
     "fpts": 65.0,
@@ -5077,7 +5097,7 @@
    {
     "player": "Allen Graves",
     "team": "Joseph's Scary Team",
-    "now": "Spicy town Mayo",
+    "now": "free agent",
     "date": "2026-12-08",
     "games": 7,
     "fpts": 63.0,
@@ -5383,7 +5403,7 @@
    {
     "player": "Aaron Nesmith",
     "team": "Joseph's Scary Team",
-    "now": "free agent",
+    "now": "Kream team",
     "date": "2026-12-21",
     "games": 0,
     "fpts": 0,
@@ -5437,6 +5457,24 @@
    {
     "player": "Reed Sheppard",
     "team": "Ant Social Behaviour",
+    "now": "free agent",
+    "date": "2026-12-23",
+    "games": 0,
+    "fpts": 0,
+    "per_game": null
+   },
+   {
+    "player": "Caleb Martin",
+    "team": "Kream team",
+    "now": "free agent",
+    "date": "2026-12-23",
+    "games": 0,
+    "fpts": 0,
+    "per_game": null
+   },
+   {
+    "player": "Allen Graves",
+    "team": "Spicy town Mayo",
     "now": "free agent",
     "date": "2026-12-23",
     "games": 0,
