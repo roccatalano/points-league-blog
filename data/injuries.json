@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-23T06:23:12.155508+00:00",
+ "updated_utc": "2026-12-23T14:11:22.409172+00:00",
  "today_et": "2026-12-23",
  "players": [
   {
@@ -1014,7 +1014,7 @@
    "note": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
    "note_date": "2026-12-23",
    "fantasy_team": "Spicy town Mayo",
-   "on_ir": false,
+   "on_ir": true,
    "per_game": {
     "FPTS": 20.4,
     "PTS": 12.3,
