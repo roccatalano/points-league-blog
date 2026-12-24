@@ -1,28 +1,7 @@
 {
- "updated_utc": "2026-12-24T06:59:28.315258+00:00",
+ "updated_utc": "2026-12-24T14:44:59.439694+00:00",
  "today_et": "2026-12-24",
  "players": [
-  {
-   "name": "Luka Doncic",
-   "nba_team": "LAL",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "injury": "Right Quadriceps",
-   "return_date": "2026-12-23",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.",
-   "note_date": "2026-12-24",
-   "fantasy_team": "Downtown Euros",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 59.3,
-    "PTS": 34.9,
-    "REB": 7.2,
-    "AST": 8.2
-   }
-  },
   {
    "name": "Alex Caruso",
    "nba_team": "OKC",
@@ -153,6 +132,27 @@
     "PTS": 19.1,
     "REB": 6.4,
     "AST": 6.7
+   }
+  },
+  {
+   "name": "Luka Doncic",
+   "nba_team": "LAL",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "injury": "Right Quadriceps",
+   "return_date": "2026-12-25",
+   "days_out": 1,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.",
+   "note_date": "2026-12-24",
+   "fantasy_team": "Downtown Euros",
+   "on_ir": false,
+   "per_game": {
+    "FPTS": 59.3,
+    "PTS": 34.9,
+    "REB": 7.2,
+    "AST": 8.2
    }
   },
   {
