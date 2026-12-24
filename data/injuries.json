@@ -1,44 +1,7 @@
 {
- "updated_utc": "2026-12-24T15:06:03.567214+00:00",
+ "updated_utc": "2026-12-24T20:26:59.253870+00:00",
  "today_et": "2026-12-24",
  "players": [
-  {
-   "name": "Alex Caruso",
-   "nba_team": "OKC",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Left Ankle",
-   "return_date": "2026-12-25",
-   "days_out": 1,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
-   "note_date": "2026-12-23",
-   "fantasy_team": "No Scrubs",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 23.7,
-    "PTS": 8.6,
-    "REB": 3.6,
-    "AST": 2.8
-   }
-  },
-  {
-   "name": "Amari Williams",
-   "nba_team": "BOS",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Teeth",
-   "return_date": "2026-12-25",
-   "days_out": 1,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports.",
-   "note_date": "2026-12-23",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
   {
    "name": "De'Anthony Melton",
    "nba_team": "GS",
@@ -77,22 +40,6 @@
    "per_game": null
   },
   {
-   "name": "Jordan Clarkson",
-   "nba_team": "NY",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Right Foot",
-   "return_date": "2026-12-25",
-   "days_out": 1,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
-   "note_date": "2026-12-16",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
    "name": "Landry Shamet",
    "nba_team": "NY",
    "pos": "G",
@@ -117,14 +64,14 @@
    "name": "LeBron James",
    "nba_team": "PHI",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Back",
    "return_date": "2026-12-25",
    "days_out": 1,
    "games_missed": 0,
    "timeframe": "Days",
    "note": "James (back) won't play in Wednesday's game against the Rockets.",
-   "note_date": "2026-12-22",
+   "note_date": "2026-12-24",
    "fantasy_team": "coachcainzey",
    "on_ir": false,
    "per_game": {
@@ -175,14 +122,14 @@
    "name": "Terrence Shannon Jr.",
    "nba_team": "MIN",
    "pos": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Left Wrist",
    "return_date": "2026-12-25",
    "days_out": 1,
    "games_missed": 0,
    "timeframe": "Days",
    "note": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
-   "note_date": "2026-12-23",
+   "note_date": "2026-12-24",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -301,6 +248,27 @@
     "PTS": 11.0,
     "REB": 3.5,
     "AST": 4.1
+   }
+  },
+  {
+   "name": "Darius Garland",
+   "nba_team": "LAC",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "injury": "Ankle",
+   "return_date": "2026-12-26",
+   "days_out": 2,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
+   "note_date": "2026-12-24",
+   "fantasy_team": "Kawhi Me A River",
+   "on_ir": false,
+   "per_game": {
+    "FPTS": 34.7,
+    "PTS": 19.8,
+    "REB": 2.4,
+    "AST": 7.0
    }
   },
   {
@@ -674,6 +642,27 @@
    }
   },
   {
+   "name": "Alex Caruso",
+   "nba_team": "OKC",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Left Ankle",
+   "return_date": "2026-12-27",
+   "days_out": 3,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
+   "note_date": "2026-12-23",
+   "fantasy_team": "No Scrubs",
+   "on_ir": false,
+   "per_game": {
+    "FPTS": 23.7,
+    "PTS": 8.6,
+    "REB": 3.6,
+    "AST": 2.8
+   }
+  },
+  {
    "name": "Cade Cunningham",
    "nba_team": "DET",
    "pos": "G",
@@ -763,6 +752,22 @@
    "games_missed": 1,
    "timeframe": "1 week",
    "note": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
+   "note_date": "2026-12-16",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Jordan Clarkson",
+   "nba_team": "NY",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Right Foot",
+   "return_date": "2026-12-27",
+   "days_out": 3,
+   "games_missed": 1,
+   "timeframe": "1 week",
+   "note": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
    "note_date": "2026-12-16",
    "fantasy_team": null,
    "on_ir": false,
@@ -886,25 +891,20 @@
    }
   },
   {
-   "name": "Anthony Edwards",
-   "nba_team": "MIN",
-   "pos": "G",
+   "name": "Amari Williams",
+   "nba_team": "BOS",
+   "pos": "F",
    "status": "Out",
-   "injury": "Right Knee",
+   "injury": "Teeth",
    "return_date": "2026-12-28",
    "days_out": 4,
-   "games_missed": 2,
+   "games_missed": 1,
    "timeframe": "1 week",
-   "note": "Edwards (knee) has been ruled out for Monday's game against the Suns.",
-   "note_date": "2026-12-20",
-   "fantasy_team": "Ant Social Behaviour",
+   "note": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.",
+   "note_date": "2026-12-24",
+   "fantasy_team": null,
    "on_ir": false,
-   "per_game": {
-    "FPTS": 48.1,
-    "PTS": 30.9,
-    "REB": 5.1,
-    "AST": 3.9
-   }
+   "per_game": null
   },
   {
    "name": "Bennedict Mathurin",
@@ -935,7 +935,7 @@
    "note": "Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per NBA reporter Marc Stein.",
    "note_date": "2026-12-20",
    "fantasy_team": "No Scrubs",
-   "on_ir": false,
+   "on_ir": true,
    "per_game": {
     "FPTS": 47.7,
     "PTS": 24.1,
@@ -1415,27 +1415,6 @@
    "per_game": null
   },
   {
-   "name": "Donte DiVincenzo",
-   "nba_team": "MIN",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Right Achilles",
-   "return_date": "2027-01-03",
-   "days_out": 10,
-   "games_missed": 5,
-   "timeframe": "1-2 weeks",
-   "note": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
-   "note_date": "2026-12-20",
-   "fantasy_team": "No Scrubs",
-   "on_ir": true,
-   "per_game": {
-    "FPTS": 23.0,
-    "PTS": 10.2,
-    "REB": 3.2,
-    "AST": 3.0
-   }
-  },
-  {
    "name": "Ty Jerome",
    "nba_team": "MEM",
    "pos": "G",
@@ -1630,6 +1609,27 @@
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
+  },
+  {
+   "name": "Anthony Edwards",
+   "nba_team": "MIN",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Right Knee",
+   "return_date": "2027-01-18",
+   "days_out": 25,
+   "games_missed": 12,
+   "timeframe": "2-4 weeks",
+   "note": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
+   "note_date": "2026-12-24",
+   "fantasy_team": "Ant Social Behaviour",
+   "on_ir": false,
+   "per_game": {
+    "FPTS": 48.1,
+    "PTS": 30.9,
+    "REB": 5.1,
+    "AST": 3.9
+   }
   },
   {
    "name": "GG Jackson",
