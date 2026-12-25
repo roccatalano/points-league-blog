@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-25T14:59:23.716714+00:00",
+ "updated_utc": "2026-12-25T15:10:19.778027+00:00",
  "today_et": "2026-12-25",
  "players": [
   {
@@ -80,22 +80,6 @@
     "REB": 5.8,
     "AST": 2.6
    }
-  },
-  {
-   "name": "Jordan Clarkson",
-   "nba_team": "NY",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Right Foot",
-   "return_date": "2026-12-25",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs.",
-   "note_date": "2026-12-24",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
   },
   {
    "name": "LeBron James",
