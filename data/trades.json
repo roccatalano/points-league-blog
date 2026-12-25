@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-25T07:20:06+00:00",
+ "updated_utc": "2026-12-25T14:59:19+00:00",
  "fa_points_per_game": 23.0,
  "fa_points_per_day": 11.04,
  "fa_pool": 10,
@@ -34,7 +34,7 @@
    "post": null,
    "so_far": {
     "from": "2026-12-16",
-    "days": 8,
+    "days": 9,
     "points": {
      "Ant Social Behaviour": 70.0,
      "Spicy town Mayo": 36.0
@@ -44,8 +44,8 @@
      "Spicy town Mayo": -34.0
     },
     "per_week": {
-     "Ant Social Behaviour": 29.8,
-     "Spicy town Mayo": -29.8
+     "Ant Social Behaviour": 26.4,
+     "Spicy town Mayo": -26.4
     },
     "games": {
      "Ant Social Behaviour": 3,
@@ -99,6 +99,10 @@
      ],
      [
       "2026-12-23",
+      34.0
+     ],
+     [
+      "2026-12-24",
       34.0
      ]
     ],
@@ -184,7 +188,7 @@
    "post": "2026-10-30-trade",
    "so_far": {
     "from": "2026-10-30",
-    "days": 55,
+    "days": 56,
     "points": {
      "Joseph's Scary Team": 1152.0,
      "coachcainzey": 860.0
@@ -194,8 +198,8 @@
      "coachcainzey": -292.0
     },
     "per_week": {
-     "Joseph's Scary Team": 37.2,
-     "coachcainzey": -37.2
+     "Joseph's Scary Team": 36.5,
+     "coachcainzey": -36.5
     },
     "games": {
      "Joseph's Scary Team": 34,
@@ -448,6 +452,10 @@
      [
       "2026-12-23",
       292.0
+     ],
+     [
+      "2026-12-24",
+      292.0
      ]
     ],
     "grade": {
@@ -531,7 +539,7 @@
    "post": "2026-10-20-trade",
    "so_far": {
     "from": "2026-10-20",
-    "days": 65,
+    "days": 66,
     "points": {
      "Kream team": 50.0,
      "coachcainzey": 76.0
@@ -824,6 +832,10 @@
      ],
      [
       "2026-12-23",
+      -26.0
+     ],
+     [
+      "2026-12-24",
       -26.0
      ]
     ],
