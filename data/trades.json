@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-26T13:35:06+00:00",
+ "updated_utc": "2026-12-26T18:37:01+00:00",
  "fa_points_per_game": 22.6,
  "fa_points_per_day": 10.85,
  "fa_pool": 10,
@@ -3917,9 +3917,9 @@
     "team": "coachcainzey",
     "now": "Downtown Euros",
     "date": "2026-10-24",
-    "games": 28,
+    "games": 29,
     "fpts": 489.0,
-    "per_game": 17.5
+    "per_game": 16.9
    },
    {
     "player": "De'Andre Hunter",
@@ -3949,6 +3949,15 @@
     "per_game": 27.5
    },
    {
+    "player": "Bilal Coulibaly",
+    "team": "Downtown Euros",
+    "now": "free agent",
+    "date": "2026-10-25",
+    "games": 28,
+    "fpts": 451.0,
+    "per_game": 16.1
+   },
+   {
     "player": "John Collins",
     "team": "Kuminga Lot",
     "now": "coachcainzey",
@@ -3956,15 +3965,6 @@
     "games": 17,
     "fpts": 450.0,
     "per_game": 26.5
-   },
-   {
-    "player": "Bilal Coulibaly",
-    "team": "Downtown Euros",
-    "now": "free agent",
-    "date": "2026-10-25",
-    "games": 27,
-    "fpts": 448.0,
-    "per_game": 16.6
    },
    {
     "player": "Gui Santos",
@@ -4277,9 +4277,9 @@
     "team": "No Scrubs",
     "now": "free agent",
     "date": "2026-11-07",
-    "games": 20,
-    "fpts": 330.0,
-    "per_game": 16.5
+    "games": 21,
+    "fpts": 333.0,
+    "per_game": 15.9
    },
    {
     "player": "Morez Johnson Jr.",
@@ -4768,6 +4768,15 @@
     "per_game": 14.1
    },
    {
+    "player": "Bilal Coulibaly",
+    "team": "Kream team",
+    "now": "free agent",
+    "date": "2026-11-23",
+    "games": 14,
+    "fpts": 197.0,
+    "per_game": 14.1
+   },
+   {
     "player": "Mario Hezonja",
     "team": "Ant Social Behaviour",
     "now": "free agent",
@@ -4793,15 +4802,6 @@
     "games": 14,
     "fpts": 195.0,
     "per_game": 13.9
-   },
-   {
-    "player": "Bilal Coulibaly",
-    "team": "Kream team",
-    "now": "free agent",
-    "date": "2026-11-23",
-    "games": 13,
-    "fpts": 194.0,
-    "per_game": 14.9
    },
    {
     "player": "Nic Claxton",
@@ -4916,9 +4916,9 @@
     "team": "NAWSectual",
     "now": "free agent",
     "date": "2026-11-04",
-    "games": 17,
-    "fpts": 156.0,
-    "per_game": 9.2
+    "games": 18,
+    "fpts": 157.0,
+    "per_game": 8.7
    },
    {
     "player": "Matisse Thybulle",
@@ -5015,9 +5015,9 @@
     "team": "coachcainzey",
     "now": "free agent",
     "date": "2026-12-07",
-    "games": 7,
-    "fpts": 120.0,
-    "per_game": 17.1
+    "games": 8,
+    "fpts": 118.0,
+    "per_game": 14.8
    },
    {
     "player": "Quentin Grimes",
@@ -5087,9 +5087,9 @@
     "team": "RayJayDaPawnSTAH",
     "now": "free agent",
     "date": "2026-11-07",
-    "games": 14,
-    "fpts": 105.0,
-    "per_game": 7.5
+    "games": 15,
+    "fpts": 106.0,
+    "per_game": 7.1
    },
    {
     "player": "Jaylen Wells",
@@ -5375,9 +5375,9 @@
     "team": "Kuminga Lot",
     "now": "Downtown Euros",
     "date": "2026-12-21",
-    "games": 2,
+    "games": 3,
     "fpts": 27.0,
-    "per_game": 13.5
+    "per_game": 9.0
    },
    {
     "player": "Precious Achiuwa",
