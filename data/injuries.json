@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-26T06:25:15.966204+00:00",
+ "updated_utc": "2026-12-26T13:35:12.420940+00:00",
  "today_et": "2026-12-26",
  "players": [
   {
@@ -331,14 +331,9 @@
    "timeframe": "Days",
    "note": "Hyland (right ankle sprain) is out for Friday's game against the Thunder.",
    "note_date": "2026-12-26",
-   "fantasy_team": "coachcainzey",
+   "fantasy_team": null,
    "on_ir": false,
-   "per_game": {
-    "FPTS": 22.4,
-    "PTS": 11.3,
-    "REB": 2.0,
-    "AST": 3.1
-   }
+   "per_game": null
   },
   {
    "name": "Cade Cunningham",
@@ -390,7 +385,7 @@
    "note": "White (groin) has been ruled out for Saturday's game against the Hawks.",
    "note_date": "2026-12-25",
    "fantasy_team": "coachcainzey",
-   "on_ir": false,
+   "on_ir": true,
    "per_game": {
     "FPTS": 29.8,
     "PTS": 18.9,
@@ -1991,27 +1986,6 @@
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
-  },
-  {
-   "name": "Draymond Green",
-   "nba_team": "GS",
-   "pos": "F",
-   "status": "Out",
-   "injury": null,
-   "return_date": null,
-   "days_out": null,
-   "games_missed": null,
-   "timeframe": "Unknown",
-   "note": "Green (undisclosed) returned to Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports.",
-   "note_date": "2026-12-26",
-   "fantasy_team": "Rye RSL",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 23.3,
-    "PTS": 5.9,
-    "REB": 5.1,
-    "AST": 5.8
-   }
   }
  ]
 }
