@@ -1,7 +1,7 @@
 {
- "updated_utc": "2026-12-27T09:10:05+00:00",
- "fa_points_per_game": 22.6,
- "fa_points_per_day": 10.85,
+ "updated_utc": "2026-12-27T16:27:23+00:00",
+ "fa_points_per_game": 22.4,
+ "fa_points_per_day": 10.75,
  "fa_pool": 10,
  "trades": [
   {
@@ -874,7 +874,7 @@
   }
  ],
  "pickups": {
-  "count": 253,
+  "count": 254,
   "best": [
    {
     "player": "Davion Mitchell",
@@ -3591,6 +3591,16 @@
     "per_start": null
    },
    {
+    "player": "Precious Achiuwa",
+    "team": "Big Herro Glick",
+    "bid": 0,
+    "type": "free agent",
+    "date": "2026-12-27",
+    "starts": 0,
+    "fpts": 0.0,
+    "per_start": null
+   },
+   {
     "player": "Anfernee Simons",
     "team": "Spicy town Mayo",
     "bid": 0,
@@ -3638,7 +3648,7 @@
    },
    {
     "team": "Big Herro Glick",
-    "pickups": 26,
+    "pickups": 27,
     "fpts": 2451.0,
     "faab": 0
    },
@@ -4874,7 +4884,7 @@
    {
     "player": "Precious Achiuwa",
     "team": "Downtown Euros",
-    "now": "free agent",
+    "now": "Big Herro Glick",
     "date": "2026-12-01",
     "games": 9,
     "fpts": 187.0,
@@ -5018,7 +5028,7 @@
    {
     "player": "Precious Achiuwa",
     "team": "Joseph's Scary Team",
-    "now": "free agent",
+    "now": "Big Herro Glick",
     "date": "2026-12-11",
     "games": 6,
     "fpts": 147.0,
@@ -5423,7 +5433,7 @@
    {
     "player": "Precious Achiuwa",
     "team": "Kream team",
-    "now": "free agent",
+    "now": "Big Herro Glick",
     "date": "2026-12-22",
     "games": 1,
     "fpts": 27.0,

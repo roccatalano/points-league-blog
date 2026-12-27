@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-27T14:47:05.219851+00:00",
+ "updated_utc": "2026-12-27T16:27:26.558828+00:00",
  "today_et": "2026-12-27",
  "players": [
   {
@@ -217,16 +217,16 @@
    "name": "Jusuf Nurkic",
    "nba_team": "UTAH",
    "pos": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Right Foot",
    "return_date": "2026-12-27",
    "days_out": 0,
    "games_missed": 0,
    "timeframe": "Days",
    "note": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers.",
-   "note_date": "2026-12-26",
+   "note_date": "2026-12-27",
    "fantasy_team": "Big Herro Glick",
-   "on_ir": false,
+   "on_ir": true,
    "per_game": {
     "FPTS": 28.2,
     "PTS": 8.4,
@@ -428,22 +428,6 @@
     "REB": 5.3,
     "AST": 1.3
    }
-  },
-  {
-   "name": "Spencer Jones",
-   "nba_team": "DEN",
-   "pos": "F",
-   "status": "Out",
-   "injury": "Left Thumb",
-   "return_date": "2026-12-27",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
-   "note_date": "2026-12-25",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
   },
   {
    "name": "Stephen Curry",
@@ -663,6 +647,22 @@
    }
   },
   {
+   "name": "Spencer Jones",
+   "nba_team": "DEN",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Left Thumb",
+   "return_date": "2026-12-28",
+   "days_out": 1,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Jones (thumb) has been ruled out for Sunday's game against Indiana.",
+   "note_date": "2026-12-27",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Terrence Shannon Jr.",
    "nba_team": "MIN",
    "pos": "G",
@@ -756,14 +756,14 @@
    "name": "Coby White",
    "nba_team": "CHA",
    "pos": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "injury": "Left Groin",
    "return_date": "2026-12-29",
    "days_out": 2,
    "games_missed": 1,
    "timeframe": "Days",
    "note": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
-   "note_date": "2026-12-26",
+   "note_date": "2026-12-27",
    "fantasy_team": "coachcainzey",
    "on_ir": false,
    "per_game": {
