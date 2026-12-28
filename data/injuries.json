@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-28T18:28:01.466630+00:00",
+ "updated_utc": "2026-12-28T18:56:55.497815+00:00",
  "today_et": "2026-12-28",
  "players": [
   {
@@ -673,14 +673,14 @@
    "name": "Kyle Kuzma",
    "nba_team": "MIL",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Abdomen",
    "return_date": "2026-12-29",
    "days_out": 1,
    "games_missed": 0,
    "timeframe": "Days",
    "note": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic.",
-   "note_date": "2026-12-26",
+   "note_date": "2026-12-28",
    "fantasy_team": "NAWSectual",
    "on_ir": false,
    "per_game": {
