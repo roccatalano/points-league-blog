@@ -1,19 +1,19 @@
 {
- "updated_utc": "2026-12-28T07:40:53+00:00",
+ "updated_utc": "2026-12-28T18:27:58+00:00",
  "summary": {
-  "matchups": 63,
-  "called": 39,
-  "callable": 63,
-  "brier": 0.243,
-  "avg_miss_points": 146.4,
-  "bias_points": -46.9,
-  "in_range": 36,
+  "matchups": 70,
+  "called": 45,
+  "callable": 69,
+  "brier": 0.224,
+  "avg_miss_points": 143.1,
+  "bias_points": -51.8,
+  "in_range": 43,
   "range_target_pct": 80,
   "calibration": [
    {
     "bucket": "50-60%",
-    "n": 8,
-    "fav_won_pct": 62
+    "n": 9,
+    "fav_won_pct": 67
    },
    {
     "bucket": "60-70%",
@@ -22,34 +22,34 @@
    },
    {
     "bucket": "70-80%",
-    "n": 9,
-    "fav_won_pct": 78
+    "n": 10,
+    "fav_won_pct": 80
    },
    {
     "bucket": "80-90%",
-    "n": 9,
-    "fav_won_pct": 67
+    "n": 12,
+    "fav_won_pct": 75
    },
    {
     "bucket": "90-100%",
-    "n": 23,
-    "fav_won_pct": 78
+    "n": 25,
+    "fav_won_pct": 80
    }
   ],
   "live_only": {
-   "matchups": 42,
-   "called": 26,
-   "callable": 42,
-   "brier": 0.252,
-   "avg_miss_points": 141.4,
-   "bias_points": -32.0,
-   "in_range": 21,
+   "matchups": 49,
+   "called": 32,
+   "callable": 48,
+   "brier": 0.224,
+   "avg_miss_points": 137.4,
+   "bias_points": -41.1,
+   "in_range": 28,
    "range_target_pct": 80,
    "calibration": [
     {
      "bucket": "50-60%",
-     "n": 4,
-     "fav_won_pct": 50
+     "n": 5,
+     "fav_won_pct": 60
     },
     {
      "bucket": "60-70%",
@@ -58,18 +58,18 @@
     },
     {
      "bucket": "70-80%",
-     "n": 4,
-     "fav_won_pct": 75
+     "n": 5,
+     "fav_won_pct": 80
     },
     {
      "bucket": "80-90%",
-     "n": 7,
-     "fav_won_pct": 71
+     "n": 10,
+     "fav_won_pct": 80
     },
     {
      "bucket": "90-100%",
-     "n": 19,
-     "fav_won_pct": 74
+     "n": 21,
+     "fav_won_pct": 76
     }
    ]
   },
@@ -1674,7 +1674,7 @@
    "opening": true,
    "rebuilt": false,
    "saved_utc": "2026-12-21T17:29:54+00:00",
-   "finished": false,
+   "finished": true,
    "matchups": [
     {
      "home": "Ant Social Behaviour",
@@ -1687,6 +1687,17 @@
      "margin_80": [
       -174.1,
       166.6
+     ],
+     "actual": [
+      1095.0,
+      969.0
+     ],
+     "called": null,
+     "brier": 0.25,
+     "in_range": true,
+     "miss": [
+      -114.4,
+      -242.0
      ]
     },
     {
@@ -1700,6 +1711,17 @@
      "margin_80": [
       -64.6,
       301.1
+     ],
+     "actual": [
+      1328.0,
+      1314.0
+     ],
+     "called": true,
+     "brier": 0.044,
+     "in_range": true,
+     "miss": [
+      -82.1,
+      22.1
      ]
     },
     {
@@ -1713,6 +1735,17 @@
      "margin_80": [
       -273.4,
       46.2
+     ],
+     "actual": [
+      1042.0,
+      1140.0
+     ],
+     "called": true,
+     "brier": 0.036,
+     "in_range": true,
+     "miss": [
+      -87.3,
+      -101.7
      ]
     },
     {
@@ -1726,6 +1759,17 @@
      "margin_80": [
       -47.6,
       328.8
+     ],
+     "actual": [
+      1359.0,
+      1064.0
+     ],
+     "called": true,
+     "brier": 0.026,
+     "in_range": true,
+     "miss": [
+      -34.2,
+      -186.6
      ]
     },
     {
@@ -1739,6 +1783,17 @@
      "margin_80": [
       -21.6,
       301.0
+     ],
+     "actual": [
+      1091.0,
+      854.0
+     ],
+     "called": true,
+     "brier": 0.02,
+     "in_range": true,
+     "miss": [
+      -229.1,
+      -324.4
      ]
     },
     {
@@ -1752,6 +1807,17 @@
      "margin_80": [
       -0.0,
       310.4
+     ],
+     "actual": [
+      1349.0,
+      1076.0
+     ],
+     "called": true,
+     "brier": 0.01,
+     "in_range": true,
+     "miss": [
+      71.8,
+      -48.6
      ]
     },
     {
@@ -1765,6 +1831,117 @@
      "margin_80": [
       -1294.2,
       -1055.0
+     ],
+     "actual": [
+      0.0,
+      1219.0
+     ],
+     "called": true,
+     "brier": 0.0,
+     "in_range": true,
+     "miss": [
+      -14.4,
+      30.5
+     ]
+    }
+   ]
+  },
+  {
+   "week": 11,
+   "opening": true,
+   "rebuilt": false,
+   "saved_utc": "2026-12-28T18:27:47+00:00",
+   "finished": false,
+   "matchups": [
+    {
+     "home": "Kuminga Lot",
+     "away": "Kream team",
+     "home_win_pct": 44,
+     "proj": [
+      1336.1,
+      1360.9
+     ],
+     "margin_80": [
+      -203.3,
+      155.6
+     ]
+    },
+    {
+     "home": "NAWSectual",
+     "away": "Ant Social Behaviour",
+     "home_win_pct": 33,
+     "proj": [
+      1294.5,
+      1353.0
+     ],
+     "margin_80": [
+      -226.5,
+      113.3
+     ]
+    },
+    {
+     "home": "No Scrubs",
+     "away": "Downtown Euros",
+     "home_win_pct": 70,
+     "proj": [
+      1444.5,
+      1359.7
+     ],
+     "margin_80": [
+      -106.9,
+      279.8
+     ]
+    },
+    {
+     "home": "Big Herro Glick",
+     "away": "Spicy town Mayo",
+     "home_win_pct": 15,
+     "proj": [
+      1271.4,
+      1409.5
+     ],
+     "margin_80": [
+      -308.9,
+      34.8
+     ]
+    },
+    {
+     "home": "RayJayDaPawnSTAH",
+     "away": "Kawhi Me A River",
+     "home_win_pct": 12,
+     "proj": [
+      1294.2,
+      1453.7
+     ],
+     "margin_80": [
+      -338.2,
+      14.2
+     ]
+    },
+    {
+     "home": "Joseph's Scary Team",
+     "away": "BYE",
+     "home_win_pct": 100,
+     "proj": [
+      1300.8,
+      10.9
+     ],
+     "margin_80": [
+      1168.4,
+      1411.7
+     ]
+    },
+    {
+     "home": "Rye RSL",
+     "away": "coachcainzey",
+     "home_win_pct": 0,
+     "proj": [
+      1073.3,
+      1541.5
+     ],
+     "margin_80": [
+      -639.4,
+      -304.3
      ]
     }
    ]

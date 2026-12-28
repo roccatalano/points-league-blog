@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-28T18:09:38.659811+00:00",
+ "updated_utc": "2026-12-28T18:28:01.466630+00:00",
  "today_et": "2026-12-28",
  "players": [
   {
@@ -665,14 +665,9 @@
    "timeframe": "Days",
    "note": "Murray (back) is out for Sunday's game against the Lakers.",
    "note_date": "2026-12-28",
-   "fantasy_team": "Downtown Euros",
+   "fantasy_team": null,
    "on_ir": false,
-   "per_game": {
-    "FPTS": 15.2,
-    "PTS": 4.9,
-    "REB": 3.2,
-    "AST": 1.5
-   }
+   "per_game": null
   },
   {
    "name": "Kyle Kuzma",
@@ -1150,14 +1145,9 @@
    "timeframe": "Days",
    "note": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers.",
    "note_date": "2026-12-28",
-   "fantasy_team": "coachcainzey",
+   "fantasy_team": null,
    "on_ir": false,
-   "per_game": {
-    "FPTS": 26.2,
-    "PTS": 13.6,
-    "REB": 6.1,
-    "AST": 1.1
-   }
+   "per_game": null
   },
   {
    "name": "Josh Green",
@@ -1204,7 +1194,7 @@
    "note": "Nurkic (foot) has been ruled out for Sunday's game against the Kings.",
    "note_date": "2026-12-28",
    "fantasy_team": "Big Herro Glick",
-   "on_ir": true,
+   "on_ir": false,
    "per_game": {
     "FPTS": 28.2,
     "PTS": 8.4,
