@@ -1,39 +1,7 @@
 {
- "updated_utc": "2026-12-30T11:04:25.362588+00:00",
+ "updated_utc": "2026-12-30T15:33:29.486933+00:00",
  "today_et": "2026-12-30",
  "players": [
-  {
-   "name": "Maliq Brown",
-   "nba_team": "SA",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Left Lower Leg",
-   "return_date": "2026-12-29",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
-   "note_date": "2026-12-22",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Tyler Nickel",
-   "nba_team": "NY",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Left Hamstring",
-   "return_date": "2026-12-29",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",
-   "note_date": "2026-12-28",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
   {
    "name": "Devin Carter",
    "nba_team": "BOS",
@@ -495,6 +463,22 @@
    "per_game": null
   },
   {
+   "name": "Maliq Brown",
+   "nba_team": "SA",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "injury": "Left Lower Leg",
+   "return_date": "2026-12-31",
+   "days_out": 1,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
+   "note_date": "2026-12-22",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Rui Hachimura",
    "nba_team": "DEN",
    "pos": "F",
@@ -534,6 +518,27 @@
     "PTS": 13.4,
     "REB": 4.2,
     "AST": 4.5
+   }
+  },
+  {
+   "name": "Cooper Flagg",
+   "nba_team": "DAL",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "injury": "Right Arm",
+   "return_date": "2027-01-01",
+   "days_out": 2,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami.",
+   "note_date": "2026-12-30",
+   "fantasy_team": "RayJayDaPawnSTAH",
+   "on_ir": false,
+   "per_game": {
+    "FPTS": 53.4,
+    "PTS": 27.1,
+    "REB": 7.0,
+    "AST": 7.1
    }
   },
   {
@@ -685,6 +690,22 @@
    "games_missed": 0,
    "timeframe": "Days",
    "note": "Lawal (ankle) has been ruled out for Tuesday's game against the Heat.",
+   "note_date": "2026-12-28",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Tyler Nickel",
+   "nba_team": "NY",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "injury": "Left Hamstring",
+   "return_date": "2027-01-01",
+   "days_out": 2,
+   "games_missed": 2,
+   "timeframe": "Days",
+   "note": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",
    "note_date": "2026-12-28",
    "fantasy_team": null,
    "on_ir": false,
@@ -847,7 +868,7 @@
    "name": "Kris Murray",
    "nba_team": "MEM",
    "pos": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "injury": "Back",
    "return_date": "2027-01-03",
    "days_out": 4,
