@@ -1,7 +1,7 @@
 {
- "updated_utc": "2026-12-30T11:04:21+00:00",
- "fa_points_per_game": 22.2,
- "fa_points_per_day": 10.66,
+ "updated_utc": "2026-12-30T18:38:57+00:00",
+ "fa_points_per_game": 22.5,
+ "fa_points_per_day": 10.8,
  "fa_pool": 10,
  "trades": [
   {
@@ -910,7 +910,7 @@
   }
  ],
  "pickups": {
-  "count": 261,
+  "count": 262,
   "best": [
    {
     "player": "Davion Mitchell",
@@ -3717,6 +3717,16 @@
     "per_start": null
    },
    {
+    "player": "Charles Bassey",
+    "team": "Joseph's Scary Team",
+    "bid": 0,
+    "type": "free agent",
+    "date": "2026-12-30",
+    "starts": 0,
+    "fpts": 0.0,
+    "per_start": null
+   },
+   {
     "player": "Anfernee Simons",
     "team": "Spicy town Mayo",
     "bid": 0,
@@ -3748,7 +3758,7 @@
    },
    {
     "team": "Joseph's Scary Team",
-    "pickups": 26,
+    "pickups": 27,
     "fpts": 3200.0,
     "faab": 0
    },
@@ -3815,7 +3825,7 @@
   ]
  },
  "drops": {
-  "count": 227,
+  "count": 228,
   "all": [
    {
     "player": "Davion Mitchell",
@@ -4900,7 +4910,7 @@
    {
     "player": "Charles Bassey",
     "team": "Kream team",
-    "now": "free agent",
+    "now": "Joseph's Scary Team",
     "date": "2026-12-09",
     "games": 11,
     "fpts": 231.0,
@@ -5584,7 +5594,7 @@
    {
     "player": "Charles Bassey",
     "team": "No Scrubs",
-    "now": "free agent",
+    "now": "Joseph's Scary Team",
     "date": "2026-12-26",
     "games": 2,
     "fpts": 35.0,
@@ -5856,6 +5866,15 @@
     "team": "Big Herro Glick",
     "now": "free agent",
     "date": "2026-12-29",
+    "games": 0,
+    "fpts": 0,
+    "per_game": null
+   },
+   {
+    "player": "Cameron Johnson",
+    "team": "Joseph's Scary Team",
+    "now": "free agent",
+    "date": "2026-12-30",
     "games": 0,
     "fpts": 0,
     "per_game": null
