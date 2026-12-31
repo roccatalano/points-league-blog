@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-31T07:01:12.020011+00:00",
+ "updated_utc": "2026-12-31T15:35:12.761166+00:00",
  "today_et": "2026-12-31",
  "players": [
   {
@@ -207,6 +207,22 @@
     "REB": 4.6,
     "AST": 2.3
    }
+  },
+  {
+   "name": "T.J. McConnell",
+   "nba_team": "IND",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "injury": "Left Hamstring",
+   "return_date": "2026-12-31",
+   "days_out": 0,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "McConnell (hamstring injury management) is listed as questionable for Thursday's game against the Magic.",
+   "note_date": "2026-12-31",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
   },
   {
    "name": "Ugonna Onyenso",
@@ -709,6 +725,22 @@
    "games_missed": 0,
    "timeframe": "Days",
    "note": "Payton (knee) is out for Wednesday's game against the Rockets.",
+   "note_date": "2026-12-31",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Grant Williams",
+   "nba_team": "CHA",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Personal",
+   "return_date": "2027-01-02",
+   "days_out": 2,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Williams (personal) has been ruled out for Thursday's game against the Spurs.",
    "note_date": "2026-12-31",
    "fantasy_team": null,
    "on_ir": false,
