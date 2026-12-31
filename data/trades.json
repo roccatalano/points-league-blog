@@ -1,7 +1,7 @@
 {
- "updated_utc": "2026-12-31T15:35:08+00:00",
- "fa_points_per_game": 22.7,
- "fa_points_per_day": 10.9,
+ "updated_utc": "2026-12-31T21:41:29+00:00",
+ "fa_points_per_game": 23.1,
+ "fa_points_per_day": 11.09,
  "fa_pool": 10,
  "trades": [
   {
@@ -3880,9 +3880,9 @@
     "team": "Downtown Euros",
     "now": "Kuminga Lot",
     "date": "2026-10-24",
-    "games": 29,
-    "fpts": 771.0,
-    "per_game": 26.6
+    "games": 30,
+    "fpts": 778.0,
+    "per_game": 25.9
    },
    {
     "player": "Tre Jones",
@@ -3939,13 +3939,22 @@
     "per_game": 31.0
    },
    {
+    "player": "Brook Lopez",
+    "team": "RayJayDaPawnSTAH",
+    "now": "No Scrubs",
+    "date": "2026-11-07",
+    "games": 25,
+    "fpts": 674.0,
+    "per_game": 27.0
+   },
+   {
     "player": "Tristan da Silva",
     "team": "Big Herro Glick",
     "now": "No Scrubs",
     "date": "2026-10-25",
-    "games": 28,
-    "fpts": 667.0,
-    "per_game": 23.8
+    "games": 29,
+    "fpts": 673.0,
+    "per_game": 23.2
    },
    {
     "player": "Collin Gillespie",
@@ -3955,15 +3964,6 @@
     "games": 26,
     "fpts": 665.0,
     "per_game": 25.6
-   },
-   {
-    "player": "Brook Lopez",
-    "team": "RayJayDaPawnSTAH",
-    "now": "No Scrubs",
-    "date": "2026-11-07",
-    "games": 24,
-    "fpts": 652.0,
-    "per_game": 27.2
    },
    {
     "player": "Quentin Grimes",
@@ -4006,9 +4006,9 @@
     "team": "Spicy town Mayo",
     "now": "No Scrubs",
     "date": "2026-11-14",
-    "games": 20,
-    "fpts": 602.0,
-    "per_game": 30.1
+    "games": 21,
+    "fpts": 627.0,
+    "per_game": 29.9
    },
    {
     "player": "De'Andre Hunter",
@@ -4128,6 +4128,15 @@
     "per_game": 16.3
    },
    {
+    "player": "Obi Toppin",
+    "team": "No Scrubs",
+    "now": "coachcainzey",
+    "date": "2026-11-09",
+    "games": 24,
+    "fpts": 488.0,
+    "per_game": 20.3
+   },
+   {
     "player": "Mikel Brown Jr.",
     "team": "coachcainzey",
     "now": "Spicy town Mayo",
@@ -4144,15 +4153,6 @@
     "games": 30,
     "fpts": 487.0,
     "per_game": 16.2
-   },
-   {
-    "player": "Obi Toppin",
-    "team": "No Scrubs",
-    "now": "coachcainzey",
-    "date": "2026-11-09",
-    "games": 23,
-    "fpts": 476.0,
-    "per_game": 20.7
    },
    {
     "player": "Oso Ighodaro",
@@ -4222,9 +4222,9 @@
     "team": "Joseph's Scary Team",
     "now": "Spicy town Mayo",
     "date": "2026-10-30",
-    "games": 26,
-    "fpts": 438.0,
-    "per_game": 16.8
+    "games": 27,
+    "fpts": 448.0,
+    "per_game": 16.6
    },
    {
     "player": "Kentavious Caldwell-Pope",
@@ -4245,6 +4245,15 @@
     "per_game": 19.5
    },
    {
+    "player": "T.J. McConnell",
+    "team": "Ant Social Behaviour",
+    "now": "free agent",
+    "date": "2026-10-21",
+    "games": 20,
+    "fpts": 426.0,
+    "per_game": 21.3
+   },
+   {
     "player": "Jared McCain",
     "team": "No Scrubs",
     "now": "Ant Social Behaviour",
@@ -4261,6 +4270,15 @@
     "games": 14,
     "fpts": 425.0,
     "per_game": 30.4
+   },
+   {
+    "player": "Kingston Flemings",
+    "team": "Big Herro Glick",
+    "now": "Kuminga Lot",
+    "date": "2026-11-23",
+    "games": 16,
+    "fpts": 422.0,
+    "per_game": 26.4
    },
    {
     "player": "Ziaire Williams",
@@ -4335,6 +4353,15 @@
     "per_game": 19.5
    },
    {
+    "player": "Dennis Schroder",
+    "team": "No Scrubs",
+    "now": "Downtown Euros",
+    "date": "2026-10-20",
+    "games": 22,
+    "fpts": 407.0,
+    "per_game": 18.5
+   },
+   {
     "player": "Danny Wolf",
     "team": "coachcainzey",
     "now": "free agent",
@@ -4353,15 +4380,6 @@
     "per_game": 22.5
    },
    {
-    "player": "Kingston Flemings",
-    "team": "Big Herro Glick",
-    "now": "Kuminga Lot",
-    "date": "2026-11-23",
-    "games": 15,
-    "fpts": 402.0,
-    "per_game": 26.8
-   },
-   {
     "player": "Bones Hyland",
     "team": "Big Herro Glick",
     "now": "free agent",
@@ -4369,15 +4387,6 @@
     "games": 12,
     "fpts": 402.0,
     "per_game": 33.5
-   },
-   {
-    "player": "T.J. McConnell",
-    "team": "Ant Social Behaviour",
-    "now": "free agent",
-    "date": "2026-10-21",
-    "games": 19,
-    "fpts": 397.0,
-    "per_game": 20.9
    },
    {
     "player": "Kentavious Caldwell-Pope",
@@ -4389,13 +4398,13 @@
     "per_game": 14.6
    },
    {
-    "player": "Dennis Schroder",
-    "team": "No Scrubs",
-    "now": "Downtown Euros",
-    "date": "2026-10-20",
-    "games": 21,
-    "fpts": 391.0,
-    "per_game": 18.6
+    "player": "Obi Toppin",
+    "team": "Kream team",
+    "now": "coachcainzey",
+    "date": "2026-11-23",
+    "games": 17,
+    "fpts": 394.0,
+    "per_game": 23.2
    },
    {
     "player": "Quentin Grimes",
@@ -4405,15 +4414,6 @@
     "games": 17,
     "fpts": 388.0,
     "per_game": 22.8
-   },
-   {
-    "player": "Obi Toppin",
-    "team": "Kream team",
-    "now": "coachcainzey",
-    "date": "2026-11-23",
-    "games": 16,
-    "fpts": 382.0,
-    "per_game": 23.9
    },
    {
     "player": "De'Anthony Melton",
@@ -4441,6 +4441,15 @@
     "games": 23,
     "fpts": 371.0,
     "per_game": 16.1
+   },
+   {
+    "player": "Dennis Schroder",
+    "team": "Spicy town Mayo",
+    "now": "Downtown Euros",
+    "date": "2026-10-24",
+    "games": 20,
+    "fpts": 370.0,
+    "per_game": 18.5
    },
    {
     "player": "Malik Monk",
@@ -4495,15 +4504,6 @@
     "games": 19,
     "fpts": 357.0,
     "per_game": 18.8
-   },
-   {
-    "player": "Dennis Schroder",
-    "team": "Spicy town Mayo",
-    "now": "Downtown Euros",
-    "date": "2026-10-24",
-    "games": 19,
-    "fpts": 354.0,
-    "per_game": 18.6
    },
    {
     "player": "Brandon Williams",
@@ -4569,6 +4569,15 @@
     "per_game": 16.0
    },
    {
+    "player": "Kingston Flemings",
+    "team": "Joseph's Scary Team",
+    "now": "Kuminga Lot",
+    "date": "2026-12-10",
+    "games": 10,
+    "fpts": 337.0,
+    "per_game": 33.7
+   },
+   {
     "player": "Trevon Brazile",
     "team": "Big Herro Glick",
     "now": "free agent",
@@ -4576,6 +4585,24 @@
     "games": 22,
     "fpts": 335.0,
     "per_game": 15.2
+   },
+   {
+    "player": "Grayson Allen",
+    "team": "RayJayDaPawnSTAH",
+    "now": "Big Herro Glick",
+    "date": "2026-12-04",
+    "games": 12,
+    "fpts": 333.0,
+    "per_game": 27.8
+   },
+   {
+    "player": "Isaiah Jackson",
+    "team": "Joseph's Scary Team",
+    "now": "free agent",
+    "date": "2026-11-14",
+    "games": 17,
+    "fpts": 332.0,
+    "per_game": 19.5
    },
    {
     "player": "Jaxson Hayes",
@@ -4596,15 +4623,6 @@
     "per_game": 21.5
    },
    {
-    "player": "Isaiah Jackson",
-    "team": "Joseph's Scary Team",
-    "now": "free agent",
-    "date": "2026-11-14",
-    "games": 16,
-    "fpts": 318.0,
-    "per_game": 19.9
-   },
-   {
     "player": "Keldon Johnson",
     "team": "Big Herro Glick",
     "now": "free agent",
@@ -4612,15 +4630,6 @@
     "games": 18,
     "fpts": 317.0,
     "per_game": 17.6
-   },
-   {
-    "player": "Kingston Flemings",
-    "team": "Joseph's Scary Team",
-    "now": "Kuminga Lot",
-    "date": "2026-12-10",
-    "games": 9,
-    "fpts": 317.0,
-    "per_game": 35.2
    },
    {
     "player": "DeMar DeRozan",
@@ -4639,15 +4648,6 @@
     "games": 18,
     "fpts": 308.0,
     "per_game": 17.1
-   },
-   {
-    "player": "Grayson Allen",
-    "team": "RayJayDaPawnSTAH",
-    "now": "Big Herro Glick",
-    "date": "2026-12-04",
-    "games": 11,
-    "fpts": 308.0,
-    "per_game": 28.0
    },
    {
     "player": "Jaylen Wells",
@@ -4684,6 +4684,15 @@
     "games": 13,
     "fpts": 295.0,
     "per_game": 22.7
+   },
+   {
+    "player": "Max Strus",
+    "team": "coachcainzey",
+    "now": "free agent",
+    "date": "2026-11-27",
+    "games": 15,
+    "fpts": 294.0,
+    "per_game": 19.6
    },
    {
     "player": "Ryan Dunn",
@@ -4731,6 +4740,15 @@
     "per_game": 25.5
    },
    {
+    "player": "Keaton Wagler",
+    "team": "coachcainzey",
+    "now": "Spicy town Mayo",
+    "date": "2026-11-19",
+    "games": 18,
+    "fpts": 278.0,
+    "per_game": 15.4
+   },
+   {
     "player": "Klay Thompson",
     "team": "No Scrubs",
     "now": "Big Herro Glick",
@@ -4740,13 +4758,13 @@
     "per_game": 25.0
    },
    {
-    "player": "Max Strus",
-    "team": "coachcainzey",
-    "now": "free agent",
-    "date": "2026-11-27",
+    "player": "Kevin Porter Jr.",
+    "team": "RayJayDaPawnSTAH",
+    "now": "Downtown Euros",
+    "date": "2026-10-21",
     "games": 14,
-    "fpts": 273.0,
-    "per_game": 19.5
+    "fpts": 272.0,
+    "per_game": 19.4
    },
    {
     "player": "Taylor Hendricks",
@@ -4756,15 +4774,6 @@
     "games": 19,
     "fpts": 272.0,
     "per_game": 14.3
-   },
-   {
-    "player": "Keaton Wagler",
-    "team": "coachcainzey",
-    "now": "Spicy town Mayo",
-    "date": "2026-11-19",
-    "games": 17,
-    "fpts": 268.0,
-    "per_game": 15.8
    },
    {
     "player": "Ziaire Williams",
@@ -4792,15 +4801,6 @@
     "games": 12,
     "fpts": 261.0,
     "per_game": 21.8
-   },
-   {
-    "player": "Kevin Porter Jr.",
-    "team": "RayJayDaPawnSTAH",
-    "now": "Downtown Euros",
-    "date": "2026-10-21",
-    "games": 13,
-    "fpts": 260.0,
-    "per_game": 20.0
    },
    {
     "player": "Dominick Barlow",
@@ -4866,6 +4866,15 @@
     "per_game": 11.0
    },
    {
+    "player": "Christian Anderson",
+    "team": "Downtown Euros",
+    "now": "free agent",
+    "date": "2026-11-30",
+    "games": 15,
+    "fpts": 248.0,
+    "per_game": 16.5
+   },
+   {
     "player": "DeMar DeRozan",
     "team": "Big Herro Glick",
     "now": "free agent",
@@ -4902,6 +4911,15 @@
     "per_game": 12.1
    },
    {
+    "player": "Dennis Schroder",
+    "team": "Rye RSL",
+    "now": "Downtown Euros",
+    "date": "2026-11-08",
+    "games": 13,
+    "fpts": 241.0,
+    "per_game": 18.5
+   },
+   {
     "player": "Sam Hauser",
     "team": "coachcainzey",
     "now": "free agent",
@@ -4909,6 +4927,15 @@
     "games": 15,
     "fpts": 241.0,
     "per_game": 16.1
+   },
+   {
+    "player": "Isaiah Jackson",
+    "team": "No Scrubs",
+    "now": "free agent",
+    "date": "2026-11-22",
+    "games": 13,
+    "fpts": 240.0,
+    "per_game": 18.5
    },
    {
     "player": "Myles Turner",
@@ -4956,24 +4983,6 @@
     "per_game": 22.8
    },
    {
-    "player": "Isaiah Jackson",
-    "team": "No Scrubs",
-    "now": "free agent",
-    "date": "2026-11-22",
-    "games": 12,
-    "fpts": 226.0,
-    "per_game": 18.8
-   },
-   {
-    "player": "Dennis Schroder",
-    "team": "Rye RSL",
-    "now": "Downtown Euros",
-    "date": "2026-11-08",
-    "games": 12,
-    "fpts": 225.0,
-    "per_game": 18.8
-   },
-   {
     "player": "Sandro Mamukelashvili",
     "team": "Kream team",
     "now": "free agent",
@@ -5010,13 +5019,13 @@
     "per_game": 20.1
    },
    {
-    "player": "Christian Anderson",
-    "team": "Downtown Euros",
-    "now": "free agent",
-    "date": "2026-11-30",
-    "games": 14,
-    "fpts": 221.0,
-    "per_game": 15.8
+    "player": "Kingston Flemings",
+    "team": "Spicy town Mayo",
+    "now": "Kuminga Lot",
+    "date": "2026-12-19",
+    "games": 7,
+    "fpts": 220.0,
+    "per_game": 31.4
    },
    {
     "player": "Egor Demin",
@@ -5046,13 +5055,22 @@
     "per_game": 29.9
    },
    {
-    "player": "Kingston Flemings",
-    "team": "Spicy town Mayo",
-    "now": "Kuminga Lot",
-    "date": "2026-12-19",
-    "games": 6,
-    "fpts": 200.0,
-    "per_game": 33.3
+    "player": "Meleek Thomas",
+    "team": "Downtown Euros",
+    "now": "free agent",
+    "date": "2026-11-28",
+    "games": 13,
+    "fpts": 197.0,
+    "per_game": 15.2
+   },
+   {
+    "player": "Ousmane Dieng",
+    "team": "Joseph's Scary Team",
+    "now": "free agent",
+    "date": "2026-12-03",
+    "games": 11,
+    "fpts": 197.0,
+    "per_game": 17.9
    },
    {
     "player": "Mario Hezonja",
@@ -5062,6 +5080,15 @@
     "games": 14,
     "fpts": 196.0,
     "per_game": 14.0
+   },
+   {
+    "player": "Aaron Nesmith",
+    "team": "coachcainzey",
+    "now": "Kream team",
+    "date": "2026-12-18",
+    "games": 6,
+    "fpts": 195.0,
+    "per_game": 32.5
    },
    {
     "player": "Andrew Wiggins",
@@ -5109,6 +5136,15 @@
     "per_game": 18.9
    },
    {
+    "player": "Luguentz Dort",
+    "team": "Big Herro Glick",
+    "now": "free agent",
+    "date": "2026-12-05",
+    "games": 9,
+    "fpts": 189.0,
+    "per_game": 21.0
+   },
+   {
     "player": "Deandre Ayton",
     "team": "NAWSectual",
     "now": "free agent",
@@ -5118,15 +5154,6 @@
     "per_game": 9.6
    },
    {
-    "player": "Meleek Thomas",
-    "team": "Downtown Euros",
-    "now": "free agent",
-    "date": "2026-11-28",
-    "games": 12,
-    "fpts": 183.0,
-    "per_game": 15.2
-   },
-   {
     "player": "Precious Achiuwa",
     "team": "Joseph's Scary Team",
     "now": "Kream team",
@@ -5134,15 +5161,6 @@
     "games": 8,
     "fpts": 181.0,
     "per_game": 22.6
-   },
-   {
-    "player": "Ousmane Dieng",
-    "team": "Joseph's Scary Team",
-    "now": "free agent",
-    "date": "2026-12-03",
-    "games": 10,
-    "fpts": 180.0,
-    "per_game": 18.0
    },
    {
     "player": "Jaylen Wells",
@@ -5170,24 +5188,6 @@
     "games": 12,
     "fpts": 174.0,
     "per_game": 14.5
-   },
-   {
-    "player": "Luguentz Dort",
-    "team": "Big Herro Glick",
-    "now": "free agent",
-    "date": "2026-12-05",
-    "games": 8,
-    "fpts": 173.0,
-    "per_game": 21.6
-   },
-   {
-    "player": "Aaron Nesmith",
-    "team": "coachcainzey",
-    "now": "Kream team",
-    "date": "2026-12-18",
-    "games": 5,
-    "fpts": 172.0,
-    "per_game": 34.4
    },
    {
     "player": "Terrence Shannon Jr.",
@@ -5271,6 +5271,15 @@
     "per_game": 11.2
    },
    {
+    "player": "T.J. McConnell",
+    "team": "No Scrubs",
+    "now": "free agent",
+    "date": "2026-12-17",
+    "games": 6,
+    "fpts": 134.0,
+    "per_game": 22.3
+   },
+   {
     "player": "Deandre Ayton",
     "team": "RayJayDaPawnSTAH",
     "now": "free agent",
@@ -5280,6 +5289,15 @@
     "per_game": 8.2
    },
    {
+    "player": "Aaron Nesmith",
+    "team": "Joseph's Scary Team",
+    "now": "Kream team",
+    "date": "2026-12-21",
+    "games": 4,
+    "fpts": 130.0,
+    "per_game": 32.5
+   },
+   {
     "player": "Steven Adams",
     "team": "Rye RSL",
     "now": "free agent",
@@ -5287,6 +5305,24 @@
     "games": 13,
     "fpts": 129.0,
     "per_game": 9.9
+   },
+   {
+    "player": "Meleek Thomas",
+    "team": "coachcainzey",
+    "now": "free agent",
+    "date": "2026-12-07",
+    "games": 10,
+    "fpts": 129.0,
+    "per_game": 12.9
+   },
+   {
+    "player": "Obi Toppin",
+    "team": "Joseph's Scary Team",
+    "now": "coachcainzey",
+    "date": "2026-12-21",
+    "games": 5,
+    "fpts": 125.0,
+    "per_game": 25.0
    },
    {
     "player": "Andrew Wiggins",
@@ -5325,15 +5361,6 @@
     "per_game": 10.7
    },
    {
-    "player": "Meleek Thomas",
-    "team": "coachcainzey",
-    "now": "free agent",
-    "date": "2026-12-07",
-    "games": 9,
-    "fpts": 115.0,
-    "per_game": 12.8
-   },
-   {
     "player": "Keldon Johnson",
     "team": "coachcainzey",
     "now": "free agent",
@@ -5341,15 +5368,6 @@
     "games": 8,
     "fpts": 114.0,
     "per_game": 14.2
-   },
-   {
-    "player": "Obi Toppin",
-    "team": "Joseph's Scary Team",
-    "now": "coachcainzey",
-    "date": "2026-12-21",
-    "games": 4,
-    "fpts": 113.0,
-    "per_game": 28.2
    },
    {
     "player": "Bennedict Mathurin",
@@ -5379,24 +5397,6 @@
     "per_game": 27.0
    },
    {
-    "player": "Aaron Nesmith",
-    "team": "Joseph's Scary Team",
-    "now": "Kream team",
-    "date": "2026-12-21",
-    "games": 3,
-    "fpts": 107.0,
-    "per_game": 35.7
-   },
-   {
-    "player": "T.J. McConnell",
-    "team": "No Scrubs",
-    "now": "free agent",
-    "date": "2026-12-17",
-    "games": 5,
-    "fpts": 105.0,
-    "per_game": 21.0
-   },
-   {
     "player": "Reed Sheppard",
     "team": "Ant Social Behaviour",
     "now": "free agent",
@@ -5422,6 +5422,15 @@
     "games": 4,
     "fpts": 94.0,
     "per_game": 23.5
+   },
+   {
+    "player": "Meleek Thomas",
+    "team": "No Scrubs",
+    "now": "free agent",
+    "date": "2026-12-16",
+    "games": 7,
+    "fpts": 87.0,
+    "per_game": 12.4
    },
    {
     "player": "Quenton Jackson",
@@ -5460,6 +5469,15 @@
     "per_game": 13.5
    },
    {
+    "player": "Thomas Bryant",
+    "team": "Joseph's Scary Team",
+    "now": "free agent",
+    "date": "2026-12-07",
+    "games": 8,
+    "fpts": 78.0,
+    "per_game": 9.8
+   },
+   {
     "player": "Cam Thomas",
     "team": "Spicy town Mayo",
     "now": "free agent",
@@ -5467,24 +5485,6 @@
     "games": 4,
     "fpts": 76.0,
     "per_game": 19.0
-   },
-   {
-    "player": "Thomas Bryant",
-    "team": "Joseph's Scary Team",
-    "now": "free agent",
-    "date": "2026-12-07",
-    "games": 7,
-    "fpts": 75.0,
-    "per_game": 10.7
-   },
-   {
-    "player": "Meleek Thomas",
-    "team": "No Scrubs",
-    "now": "free agent",
-    "date": "2026-12-16",
-    "games": 6,
-    "fpts": 73.0,
-    "per_game": 12.2
    },
    {
     "player": "Jake LaRavia",
@@ -5512,6 +5512,15 @@
     "games": 11,
     "fpts": 63.0,
     "per_game": 5.7
+   },
+   {
+    "player": "Ja'Kobi Gillespie",
+    "team": "Downtown Euros",
+    "now": "free agent",
+    "date": "2026-12-16",
+    "games": 9,
+    "fpts": 63.0,
+    "per_game": 7.0
    },
    {
     "player": "Jordan Poole",
@@ -5568,15 +5577,6 @@
     "per_game": 11.2
    },
    {
-    "player": "Ja'Kobi Gillespie",
-    "team": "Downtown Euros",
-    "now": "free agent",
-    "date": "2026-12-16",
-    "games": 8,
-    "fpts": 55.0,
-    "per_game": 6.9
-   },
-   {
     "player": "Allen Graves",
     "team": "Spicy town Mayo",
     "now": "free agent",
@@ -5631,6 +5631,15 @@
     "per_game": 14.5
    },
    {
+    "player": "Luguentz Dort",
+    "team": "Joseph's Scary Team",
+    "now": "free agent",
+    "date": "2026-12-27",
+    "games": 2,
+    "fpts": 25.0,
+    "per_game": 12.5
+   },
+   {
     "player": "Scoot Henderson",
     "team": "Downtown Euros",
     "now": "free agent",
@@ -5647,6 +5656,15 @@
     "games": 9,
     "fpts": 18.0,
     "per_game": 2.0
+   },
+   {
+    "player": "Ryan Kalkbrenner",
+    "team": "No Scrubs",
+    "now": "free agent",
+    "date": "2026-12-28",
+    "games": 2,
+    "fpts": 16.0,
+    "per_game": 8.0
    },
    {
     "player": "Baylor Scheierman",
@@ -5667,22 +5685,22 @@
     "per_game": 13.0
    },
    {
-    "player": "Ryan Kalkbrenner",
-    "team": "No Scrubs",
+    "player": "Julian Strawther",
+    "team": "coachcainzey",
     "now": "free agent",
-    "date": "2026-12-28",
-    "games": 1,
-    "fpts": 13.0,
-    "per_game": 13.0
-   },
-   {
-    "player": "Luguentz Dort",
-    "team": "Joseph's Scary Team",
-    "now": "free agent",
-    "date": "2026-12-27",
+    "date": "2026-12-29",
     "games": 1,
     "fpts": 9.0,
     "per_game": 9.0
+   },
+   {
+    "player": "Cameron Johnson",
+    "team": "Joseph's Scary Team",
+    "now": "free agent",
+    "date": "2026-12-30",
+    "games": 1,
+    "fpts": 7.0,
+    "per_game": 7.0
    },
    {
     "player": "Justin Champagnie",
@@ -5838,28 +5856,10 @@
     "per_game": null
    },
    {
-    "player": "Julian Strawther",
-    "team": "coachcainzey",
-    "now": "free agent",
-    "date": "2026-12-29",
-    "games": 0,
-    "fpts": 0,
-    "per_game": null
-   },
-   {
     "player": "Precious Achiuwa",
     "team": "Big Herro Glick",
     "now": "Kream team",
     "date": "2026-12-29",
-    "games": 0,
-    "fpts": 0,
-    "per_game": null
-   },
-   {
-    "player": "Cameron Johnson",
-    "team": "Joseph's Scary Team",
-    "now": "free agent",
-    "date": "2026-12-30",
     "games": 0,
     "fpts": 0,
     "per_game": null
