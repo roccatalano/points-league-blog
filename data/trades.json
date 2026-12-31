@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-30T18:38:57+00:00",
+ "updated_utc": "2026-12-31T00:17:12+00:00",
  "fa_points_per_game": 22.5,
  "fa_points_per_day": 10.8,
  "fa_pool": 10,
@@ -3859,9 +3859,9 @@
     "team": "Downtown Euros",
     "now": "Kuminga Lot",
     "date": "2026-10-31",
-    "games": 26,
-    "fpts": 775.0,
-    "per_game": 29.8
+    "games": 27,
+    "fpts": 777.0,
+    "per_game": 28.8
    },
    {
     "player": "Kelly Oubre Jr.",
@@ -4030,9 +4030,9 @@
     "team": "Kream team",
     "now": "Big Herro Glick",
     "date": "2026-11-08",
-    "games": 23,
+    "games": 24,
     "fpts": 541.0,
-    "per_game": 23.5
+    "per_game": 22.5
    },
    {
     "player": "Oso Ighodaro",
@@ -4084,9 +4084,9 @@
     "team": "Spicy town Mayo",
     "now": "Big Herro Glick",
     "date": "2026-11-14",
-    "games": 20,
+    "games": 21,
     "fpts": 501.0,
-    "per_game": 25.1
+    "per_game": 23.9
    },
    {
     "player": "Gui Santos",
@@ -4372,9 +4372,9 @@
     "team": "Downtown Euros",
     "now": "Big Herro Glick",
     "date": "2026-11-23",
-    "games": 16,
+    "games": 17,
     "fpts": 390.0,
-    "per_game": 24.4
+    "per_game": 22.9
    },
    {
     "player": "Quentin Grimes",
@@ -4638,6 +4638,15 @@
     "per_game": 28.0
    },
    {
+    "player": "Isaiah Joe",
+    "team": "Spicy town Mayo",
+    "now": "RayJayDaPawnSTAH",
+    "date": "2026-11-30",
+    "games": 12,
+    "fpts": 307.0,
+    "per_game": 25.6
+   },
+   {
     "player": "Jaylen Wells",
     "team": "Spicy town Mayo",
     "now": "free agent",
@@ -4645,15 +4654,6 @@
     "games": 17,
     "fpts": 303.0,
     "per_game": 17.8
-   },
-   {
-    "player": "Isaiah Joe",
-    "team": "Spicy town Mayo",
-    "now": "RayJayDaPawnSTAH",
-    "date": "2026-11-30",
-    "games": 11,
-    "fpts": 303.0,
-    "per_game": 27.5
    },
    {
     "player": "Santi Aldama",
