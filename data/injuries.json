@@ -1,5 +1,5 @@
 {
- "updated_utc": "2027-01-01T16:02:40.043593+00:00",
+ "updated_utc": "2027-01-01T18:04:03.108850+00:00",
  "today_et": "2027-01-01",
  "players": [
   {
@@ -219,6 +219,22 @@
    }
   },
   {
+   "name": "Marcus Smart",
+   "nba_team": "HOU",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2027-01-01",
+   "days_out": 0,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": "Smart is questionable for Friday's game against the Mavericks due to an illness.",
+   "note_date": "2027-01-01",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Mitchell Robinson",
    "nba_team": "BOS",
    "pos": "C",
@@ -369,27 +385,6 @@
     "PTS": 14.7,
     "REB": 5.0,
     "AST": 1.9
-   }
-  },
-  {
-   "name": "Anthony Davis",
-   "nba_team": "GS",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Not Injury Related",
-   "return_date": "2027-01-02",
-   "days_out": 1,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
-   "note_date": "2026-12-31",
-   "fantasy_team": "No Scrubs",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 48.8,
-    "PTS": 23.8,
-    "REB": 11.3,
-    "AST": 2.7
    }
   },
   {
@@ -948,6 +943,27 @@
    }
   },
   {
+   "name": "Julian Champagnie",
+   "nba_team": "SA",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Rest",
+   "return_date": "2027-01-03",
+   "days_out": 2,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Champagnie is out for Friday's game against the Wizards due to rest.",
+   "note_date": "2027-01-01",
+   "fantasy_team": "Rye RSL",
+   "on_ir": false,
+   "per_game": {
+    "FPTS": 23.3,
+    "PTS": 10.6,
+    "REB": 5.1,
+    "AST": 1.6
+   }
+  },
+  {
    "name": "Kris Murray",
    "nba_team": "MEM",
    "pos": "F",
@@ -999,6 +1015,27 @@
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
+  },
+  {
+   "name": "Stephon Castle",
+   "nba_team": "SA",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Rest",
+   "return_date": "2027-01-03",
+   "days_out": 2,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Castle is out for Friday's game against the Wizards due to rest.",
+   "note_date": "2027-01-01",
+   "fantasy_team": "Ant Social Behaviour",
+   "on_ir": false,
+   "per_game": {
+    "FPTS": 37.7,
+    "PTS": 18.0,
+    "REB": 5.2,
+    "AST": 7.2
+   }
   },
   {
    "name": "Ben Sheppard",
@@ -1503,8 +1540,8 @@
    "days_out": 5,
    "games_missed": 2,
    "timeframe": "1 week",
-   "note": "Johnson (hamstring) won't play Thursday against the Hornets.",
-   "note_date": "2026-12-30",
+   "note": "Johnson (hamstring) is out for Friday's game against the Wizards.",
+   "note_date": "2027-01-01",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
