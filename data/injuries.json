@@ -1,55 +1,7 @@
 {
- "updated_utc": "2027-01-01T09:59:48.939563+00:00",
+ "updated_utc": "2027-01-01T16:02:40.043593+00:00",
  "today_et": "2027-01-01",
  "players": [
-  {
-   "name": "Chris Youngblood",
-   "nba_team": "POR",
-   "pos": "G",
-   "status": "Day-To-Day",
-   "injury": "Right Ankle",
-   "return_date": "2026-12-31",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Youngblood (heel) contributed zero points (0-2 FG, 0-2 3Pt) and two rebounds over eight minutes during Thursday's 118-109 victory over the Jazz.",
-   "note_date": "2026-12-30",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Maliq Brown",
-   "nba_team": "SA",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Left Lower Leg",
-   "return_date": "2026-12-31",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
-   "note_date": "2026-12-22",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Ugonna Onyenso",
-   "nba_team": "DET",
-   "pos": "C",
-   "status": "Day-To-Day",
-   "injury": "Knee",
-   "return_date": "2026-12-31",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
-   "note_date": "2026-12-30",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
   {
    "name": "Alex Sarr",
    "nba_team": "WSH",
@@ -557,6 +509,22 @@
    }
   },
   {
+   "name": "Ernest Udeh Jr.",
+   "nba_team": "CLE",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "injury": "Personal",
+   "return_date": "2027-01-02",
+   "days_out": 1,
+   "games_missed": 0,
+   "timeframe": "Days",
+   "note": null,
+   "note_date": "2027-01-01",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Gary Payton II",
    "nba_team": "GS",
    "pos": "G",
@@ -885,6 +853,22 @@
    "per_game": null
   },
   {
+   "name": "Ugonna Onyenso",
+   "nba_team": "DET",
+   "pos": "C",
+   "status": "Day-To-Day",
+   "injury": "Knee",
+   "return_date": "2027-01-02",
+   "days_out": 1,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
+   "note_date": "2026-12-30",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Walker Kessler",
    "nba_team": "LAL",
    "pos": "C",
@@ -999,6 +983,22 @@
     "REB": 4.9,
     "AST": 4.2
    }
+  },
+  {
+   "name": "Maliq Brown",
+   "nba_team": "SA",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "injury": "Left Lower Leg",
+   "return_date": "2027-01-03",
+   "days_out": 2,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
+   "note_date": "2026-12-22",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
   },
   {
    "name": "Ben Sheppard",
@@ -1455,6 +1455,22 @@
     "REB": 3.5,
     "AST": 5.5
    }
+  },
+  {
+   "name": "Chris Youngblood",
+   "nba_team": "POR",
+   "pos": "G",
+   "status": "Day-To-Day",
+   "injury": "Right Ankle",
+   "return_date": "2027-01-06",
+   "days_out": 5,
+   "games_missed": 2,
+   "timeframe": "1 week",
+   "note": "Youngblood (heel) contributed zero points (0-2 FG, 0-2 3Pt) and two rebounds over eight minutes during Thursday's 118-109 victory over the Jazz.",
+   "note_date": "2026-12-30",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
   },
   {
    "name": "De'Aaron Fox",
