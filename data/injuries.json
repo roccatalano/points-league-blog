@@ -1,5 +1,5 @@
 {
- "updated_utc": "2027-01-02T11:55:54.471833+00:00",
+ "updated_utc": "2027-01-02T14:48:03.845741+00:00",
  "today_et": "2027-01-02",
  "players": [
   {
@@ -14,22 +14,6 @@
    "timeframe": "Days",
    "note": "Awaka did not see the floor in Saturday's 115-106 loss to the Pistons.",
    "note_date": "2026-12-31",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
-   "name": "Tyler Nickel",
-   "nba_team": "NY",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Left Hamstring",
-   "return_date": "2027-01-01",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",
-   "note_date": "2026-12-28",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -820,7 +804,7 @@
    "days_out": 1,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Pickett has been ruled out for the remainder of Friday's game against the Raptors due to a left calf contusion, per NBA writer Justin Russo.",
+   "note": "Pickett (calf) closed with 11 points (4-6 FG, 3-4 3Pt) in 12 minutes during Friday's 130-95 loss to the Raptors.",
    "note_date": "2027-01-02",
    "fantasy_team": null,
    "on_ir": false,
@@ -1041,6 +1025,22 @@
     "REB": 5.2,
     "AST": 7.2
    }
+  },
+  {
+   "name": "Tyler Nickel",
+   "nba_team": "NY",
+   "pos": "F",
+   "status": "Day-To-Day",
+   "injury": "Left Hamstring",
+   "return_date": "2027-01-03",
+   "days_out": 1,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",
+   "note_date": "2026-12-28",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
   },
   {
    "name": "Will Riley",
