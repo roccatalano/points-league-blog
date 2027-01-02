@@ -1,5 +1,5 @@
 {
- "updated_utc": "2027-01-02T14:48:03.845741+00:00",
+ "updated_utc": "2027-01-02T17:52:14.727086+00:00",
  "today_et": "2027-01-02",
  "players": [
   {
@@ -178,22 +178,6 @@
    "per_game": null
   },
   {
-   "name": "Herbert Jones",
-   "nba_team": "NO",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Right Ankle",
-   "return_date": "2027-01-02",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Jones (ankle) is listed as questionable for Saturday's game against the Heat.",
-   "note_date": "2027-01-01",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
    "name": "Ja Morant",
    "nba_team": "POR",
    "pos": "G",
@@ -218,14 +202,14 @@
    "name": "Jarrett Allen",
    "nba_team": "CLE",
    "pos": "C",
-   "status": "Day-To-Day",
+   "status": "Out",
    "injury": "Knee",
    "return_date": "2027-01-02",
    "days_out": 0,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Allen (right knee injury management) is questionable for Saturday's game against the Hornets.",
-   "note_date": "2027-01-01",
+   "note": "Allen (knee) has been ruled out for Saturday's game against the Hornets, Chris Fedor of The Cleveland Plain Dealer reports.",
+   "note_date": "2027-01-02",
    "fantasy_team": "Kawhi Me A River",
    "on_ir": false,
    "per_game": {
@@ -257,22 +241,6 @@
    }
   },
   {
-   "name": "Jaylon Tyson",
-   "nba_team": "CLE",
-   "pos": "G",
-   "status": "Out",
-   "injury": "Right Ankle",
-   "return_date": "2027-01-02",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Tyson (right ankle injury management) is questionable for Saturday's game against the Hornets.",
-   "note_date": "2027-01-01",
-   "fantasy_team": null,
-   "on_ir": false,
-   "per_game": null
-  },
-  {
    "name": "Jayson Tatum",
    "nba_team": "BOS",
    "pos": "F",
@@ -298,13 +266,13 @@
    "nba_team": "CHI",
    "pos": "G",
    "status": "Day-To-Day",
-   "injury": "Back",
+   "injury": "Right Back",
    "return_date": "2027-01-02",
    "days_out": 0,
    "games_missed": 0,
    "timeframe": "Days",
-   "note": "Giddey (right low back spasms) is questionable for Saturday's game against the Lakers.",
-   "note_date": "2027-01-01",
+   "note": "Giddey (back) was downgraded to doubtful for Saturday's game against the Lakers.",
+   "note_date": "2027-01-02",
    "fantasy_team": "coachcainzey",
    "on_ir": false,
    "per_game": {
@@ -410,27 +378,6 @@
    "per_game": null
   },
   {
-   "name": "Michael Porter Jr.",
-   "nba_team": "NO",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2027-01-02",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Porter (illness) is listed as questionable for Saturday's game against Miami.",
-   "note_date": "2027-01-01",
-   "fantasy_team": "Kawhi Me A River",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 34.2,
-    "PTS": 20.5,
-    "REB": 7.0,
-    "AST": 2.2
-   }
-  },
-  {
    "name": "Mitchell Robinson",
    "nba_team": "BOS",
    "pos": "C",
@@ -524,27 +471,6 @@
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
-  },
-  {
-   "name": "Saddiq Bey",
-   "nba_team": "NO",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2027-01-02",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Bey (illness) is listed as probable for Saturday's game versus Miami.",
-   "note_date": "2027-01-01",
-   "fantasy_team": "Downtown Euros",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 26.3,
-    "PTS": 14.4,
-    "REB": 4.6,
-    "AST": 2.2
-   }
   },
   {
    "name": "Stephen Curry",
@@ -653,27 +579,6 @@
    }
   },
   {
-   "name": "Zion Williamson",
-   "nba_team": "NO",
-   "pos": "F",
-   "status": "Day-To-Day",
-   "injury": "Back",
-   "return_date": "2027-01-02",
-   "days_out": 0,
-   "games_missed": 0,
-   "timeframe": "Days",
-   "note": "Williamson (back) is listed as probable for Saturday's game against the Heat.",
-   "note_date": "2027-01-01",
-   "fantasy_team": "Rye RSL",
-   "on_ir": false,
-   "per_game": {
-    "FPTS": 38.8,
-    "PTS": 22.4,
-    "REB": 5.6,
-    "AST": 3.3
-   }
-  },
-  {
    "name": "Baba Miller",
    "nba_team": "LAC",
    "pos": "F",
@@ -706,6 +611,22 @@
    "timeframe": "Days",
    "note": "Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Monday's 127-103 preseason win over Sacramento.",
    "note_date": "2026-12-31",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Craig Porter Jr.",
+   "nba_team": "CLE",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Illness",
+   "return_date": "2027-01-03",
+   "days_out": 1,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Porter (illness) has been ruled out for Saturday's game at Charlotte, Chris Fedor of The Cleveland Plain Dealer reports.",
+   "note_date": "2027-01-02",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null
@@ -985,6 +906,22 @@
    }
   },
   {
+   "name": "Ryan Kalkbrenner",
+   "nba_team": "CHA",
+   "pos": "C",
+   "status": "Out",
+   "injury": "Left Thigh",
+   "return_date": "2027-01-03",
+   "days_out": 1,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Kalkbrenner (thigh) has been ruled out for Saturday's game against the Cavaliers.",
+   "note_date": "2027-01-02",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
    "name": "Ryan Rollins",
    "nba_team": "MIL",
    "pos": "G",
@@ -1070,6 +1007,38 @@
    "timeframe": "Days",
    "note": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
    "note_date": "2026-10-28",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Corey Kispert",
+   "nba_team": "ATL",
+   "pos": "F",
+   "status": "Out",
+   "injury": "Personal",
+   "return_date": "2027-01-04",
+   "days_out": 2,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Kispert (personal) has been ruled out for Saturday's game against Dallas.",
+   "note_date": "2027-01-02",
+   "fantasy_team": null,
+   "on_ir": false,
+   "per_game": null
+  },
+  {
+   "name": "Dailyn Swain",
+   "nba_team": "CHI",
+   "pos": "G",
+   "status": "Out",
+   "injury": "Left Ankle",
+   "return_date": "2027-01-04",
+   "days_out": 2,
+   "games_missed": 1,
+   "timeframe": "Days",
+   "note": "Swain (ankle) has been ruled out for Saturday's game against the Lakers.",
+   "note_date": "2027-01-02",
    "fantasy_team": null,
    "on_ir": false,
    "per_game": null

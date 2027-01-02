@@ -1,5 +1,5 @@
 {
- "updated_utc": "2027-01-02T11:55:51+00:00",
+ "updated_utc": "2027-01-02T17:52:08+00:00",
  "fa_points_per_game": 22.5,
  "fa_points_per_day": 10.8,
  "fa_pool": 10,
@@ -946,7 +946,7 @@
   }
  ],
  "pickups": {
-  "count": 269,
+  "count": 270,
   "best": [
    {
     "player": "Davion Mitchell",
@@ -3833,6 +3833,16 @@
     "per_start": null
    },
    {
+    "player": "Julian Strawther",
+    "team": "Joseph's Scary Team",
+    "bid": 0,
+    "type": "free agent",
+    "date": "2027-01-02",
+    "starts": 0,
+    "fpts": 0.0,
+    "per_start": null
+   },
+   {
     "player": "Anfernee Simons",
     "team": "Spicy town Mayo",
     "bid": 0,
@@ -3864,7 +3874,7 @@
    },
    {
     "team": "Joseph's Scary Team",
-    "pickups": 29,
+    "pickups": 30,
     "fpts": 3342.0,
     "faab": 0
    },
@@ -3931,7 +3941,7 @@
   ]
  },
  "drops": {
-  "count": 234,
+  "count": 235,
   "all": [
    {
     "player": "Davion Mitchell",
@@ -4773,7 +4783,7 @@
    {
     "player": "Max Strus",
     "team": "coachcainzey",
-    "now": "Joseph's Scary Team",
+    "now": "free agent",
     "date": "2026-11-27",
     "games": 16,
     "fpts": 309.0,
@@ -5745,7 +5755,7 @@
    {
     "player": "Julian Strawther",
     "team": "coachcainzey",
-    "now": "free agent",
+    "now": "Joseph's Scary Team",
     "date": "2026-12-29",
     "games": 1,
     "fpts": 28.0,
@@ -6026,6 +6036,15 @@
     "team": "Spicy town Mayo",
     "now": "free agent",
     "date": "2027-01-01",
+    "games": 0,
+    "fpts": 0,
+    "per_game": null
+   },
+   {
+    "player": "Max Strus",
+    "team": "Joseph's Scary Team",
+    "now": "free agent",
+    "date": "2027-01-02",
     "games": 0,
     "fpts": 0,
     "per_game": null
